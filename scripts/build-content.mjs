@@ -217,6 +217,7 @@ function relatedNotesForText(sourceText, notes) {
 
 async function importEssays(notes) {
   const feedUrl = process.env.SUBSTACK_RSS_URL || process.env.NEXT_PUBLIC_SUBSTACK_RSS_URL || defaultSubstackFeedUrl;
+  const archived = await readEssayArchive();
 
   try {
     const response = await fetch(feedUrl, {
@@ -228,7 +229,7 @@ async function importEssays(notes) {
 
     const xml = await response.text();
     const source = tagValue(xml, "title") || "Substack";
-    return itemBlocks(xml).map((item) => {
+    const current = itemBlocks(xml).map((item) => {
       const title = stripHtml(tagValue(item, "title"));
       const link = tagValue(item, "link") || tagValue(item, "guid");
       const date = tagValue(item, "pubDate") || tagValue(item, "dc:date") || new Date().toISOString();
@@ -248,18 +249,21 @@ async function importEssays(notes) {
     relatedNotes: relatedNotesForText(`${title}\n\n${content}`, notes)
       };
     }).filter((essay) => essay.title && essay.link);
+    const bySlug = new Map(archived.map((essay) => [essay.slug, essay]));
+    for (const essay of current) bySlug.set(essay.slug, essay);
+    return [...bySlug.values()];
   } catch (error) {
     console.warn(`Could not import Substack RSS feed: ${error.message}`);
-    try {
-      const existing = await fs.readFile(path.join(outDir, "essays.json"), "utf8");
-      const essays = JSON.parse(existing);
-      if (Array.isArray(essays)) {
-        console.warn(`Preserving ${essays.length} previously imported essays.`);
-        return essays;
-      }
-    } catch {
-      // No previous essay index exists yet.
-    }
+    return archived;
+  }
+}
+
+async function readEssayArchive() {
+  try {
+    const essays = JSON.parse(await fs.readFile(path.join(outDir, "essays.json"), "utf8"));
+    return Array.isArray(essays) ? essays : [];
+  } catch (error) {
+    if (error.code !== "ENOENT") throw error;
     return [];
   }
 }

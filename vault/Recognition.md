@@ -24,6 +24,8 @@ Many forms of exclusion emerge not from hostility but from failures of recogniti
 
 Unrecognized participation often produces unrecognized value.
 
+[[Relational Legibility]] makes previously overlooked relations visible. [[Informational Nonappropriation]] distinguishes recognition from permission to use the information or control its subject.
+
 ## Recognition and Judgment
 
 Recognition requires taking a participant's experience and interpretation seriously. It does not require treating that interpretation as a complete factual account or as exclusive authority over another participant's intention.

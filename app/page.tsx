@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import { ArrowRight, BookOpen, GitBranch, Library } from "lucide-react";
 import GraphPreview from "@/components/GraphPreview";
 import { getGraph } from "@/lib/content";
+import { inclusionismBook } from "@/lib/inclusionism-book";
 import { siteUrl } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -20,8 +21,11 @@ export default function HomePage() {
           <h1 className="brand-title mt-4 max-w-4xl text-4xl leading-[0.95] sm:text-6xl lg:text-7xl">Inclusionism</h1>
           <p className="mt-4 text-2xl font-black leading-tight text-signal sm:text-3xl">A Code of Equity</p>
           <p className="mt-4 max-w-xs text-base font-semibold leading-7 text-white/78 sm:max-w-2xl sm:text-lg">
-            A guided doorway into a canon about value, agency, ownership, legitimacy, and belonging.
+            {inclusionismBook.subtitle}.
           </p>
+          <Link href="/agency-collapse" className="mt-4 inline-flex items-center gap-2 text-sm font-bold text-signal hover:underline">
+            Explore Agency Collapse <ArrowRight size={16} aria-hidden="true" />
+          </Link>
           <div className="mt-6 grid max-w-xs gap-3 sm:flex sm:max-w-none sm:flex-wrap">
             <Link href="/graph" className="hard-button inline-flex w-full items-center justify-center gap-2 px-4 py-3 text-[0.72rem] sm:w-auto">
               <GitBranch size={17} />

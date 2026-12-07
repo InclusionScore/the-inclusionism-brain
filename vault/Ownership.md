@@ -20,6 +20,8 @@ Participation creates legitimate ownership claims.
 
 Ownership follows contribution.
 
+The [[Relational Theory of Contributor Ownership]] explains how contributors can share claims in jointly produced assets and governance without acquiring ownership over another being's identity or agency.
+
 Contributors should hold meaningful claims in the systems, institutions, datasets, economies, and intelligence infrastructures they help create.
 
 This does not mean every contribution creates identical ownership.

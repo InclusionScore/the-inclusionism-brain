@@ -15,15 +15,15 @@
       "id": "ownership",
       "title": "Ownership",
       "category": "Inclusionism Core",
-      "backlinks": 40,
-      "links": 15,
+      "backlinks": 41,
+      "links": 16,
       "excerpt": "Ownership Definition The allocation of authority, responsibility, participation rights, and claims over value-generating systems. --- Inclusionist Perspective Ownership is not merely possession. Ownership is a relationship between agents and the value-generati"
     },
     {
       "id": "participation",
       "title": "Participation",
       "category": "Inclusionism Core",
-      "backlinks": 88,
+      "backlinks": 89,
       "links": 7,
       "excerpt": "Participation Definition Active engagement in systems of value creation, governance, or coordination. --- Inclusionist Principle Civilizations flourish when participation scales broadly. Interpretive Participation Participants do not only act within systems. T"
     },
@@ -55,7 +55,7 @@
       "id": "personal-data",
       "title": "Personal Data",
       "category": "Inclusionism Core",
-      "backlinks": 16,
+      "backlinks": 17,
       "links": 13,
       "excerpt": "Personal Data Definition Personal data is metadata that derives from living and non-living individuals through existence, interaction, participation, and transaction within systems. --- Inclusionist Perspective All data is a derivative of personal data because"
     },
@@ -103,7 +103,7 @@
       "id": "universal-basic-ownership",
       "title": "Universal Basic Ownership",
       "category": "Inclusionism Core",
-      "backlinks": 15,
+      "backlinks": 16,
       "links": 6,
       "excerpt": "# Universal Basic Ownership Definition A framework in which individuals possess baseline ownership participation within civilization-scale value-generating systems. --- Inclusionist Perspective Universal Basic Ownership expands beyond income redistribution by "
     },
@@ -151,7 +151,7 @@
       "id": "belonging",
       "title": "Belonging",
       "category": "Inclusionism Core",
-      "backlinks": 43,
+      "backlinks": 44,
       "links": 10,
       "excerpt": "Belonging Definition The condition that emerges when an agent's existence, participation, agency, and value are recognized within a system. --- Inclusionist Perspective Belonging is not merely acceptance. Belonging is the experience of being recognized as a le"
     },
@@ -207,7 +207,7 @@
       "id": "personhood",
       "title": "Personhood",
       "category": "Inclusionism Core",
-      "backlinks": 5,
+      "backlinks": 6,
       "links": 9,
       "excerpt": "Personhood Definition The recognized status of an entity as a participant possessing identity, agency, and moral consideration. --- Inclusionist Perspective AI, biological systems, institutions, and future intelligences may challenge traditional boundaries of "
     },
@@ -231,8 +231,8 @@
       "id": "recognition",
       "title": "Recognition",
       "category": "Inclusionism Core",
-      "backlinks": 19,
-      "links": 9,
+      "backlinks": 22,
+      "links": 11,
       "excerpt": "Recognition Definition The acknowledgment that an agent exists, participates, contributes, or belongs within a system. --- Inclusionist Perspective Recognition transforms witnessing into social legitimacy. --- Core Principle Participation becomes meaningful wh"
     },
     {
@@ -287,9 +287,9 @@
       "id": "ai-governance",
       "title": "AI Governance",
       "category": "Inclusionism Core",
-      "backlinks": 23,
-      "links": 13,
-      "excerpt": "AI Governance Definition Systems for coordinating the development, deployment, and alignment of artificial intelligence. --- Inclusionist Perspective AI systems should maximize distributed participation, transparency, and adaptive flourishing. AI governance mu"
+      "backlinks": 25,
+      "links": 15,
+      "excerpt": "AI Governance Agency Alignment extends AI governance to the meaningful choices, rights of appeal, and participation available to people affected by AI decisions. The Intelligence Curse describes one incentive that can undermine those conditions. Definition Sys"
     },
     {
       "id": "collective-intelligence-capital",
@@ -303,7 +303,7 @@
       "id": "collective-intelligence",
       "title": "Collective Intelligence",
       "category": "Inclusionism Core",
-      "backlinks": 28,
+      "backlinks": 29,
       "links": 6,
       "excerpt": "Collective Intelligence Definition The emergent problem-solving capacity of coordinated systems. --- Core Principle Connectivity amplifies adaptive intelligence. --- Relationships - Networks - Coordination - Inclusion - Participation - Governance - Civilizatio"
     },
@@ -319,7 +319,7 @@
       "id": "intelligence-ownership",
       "title": "Intelligence Ownership",
       "category": "Inclusionism Core",
-      "backlinks": 7,
+      "backlinks": 10,
       "links": 7,
       "excerpt": "# Intelligence Ownership Definition The ownership, governance, participation rights, and value claims associated with intelligence-producing systems. --- Inclusionist Perspective As intelligence increasingly becomes collective, computational, and networked, ow"
     },
@@ -356,11 +356,35 @@
       "excerpt": "Adversarial Inquiry Definition The intentional use of competing perspectives, criticism, and disagreement to strengthen the accuracy, resilience, and adaptive capacity of knowledge systems. --- Inclusionist Perspective Healthy civilizations require disagreemen"
     },
     {
+      "id": "agency-alignment",
+      "title": "Agency Alignment",
+      "category": "Inclusionism Core",
+      "backlinks": 6,
+      "links": 6,
+      "excerpt": "Agency Alignment Agency alignment evaluates a system by how it affects the legitimate agency of those whose lives it alters. Fidelity to an owner's instructions is one technical concern. Institutions must also ask whether affected people understand consequenti"
+    },
+    {
+      "id": "agency-collapse",
+      "title": "Agency Collapse",
+      "category": "Inclusionism Core",
+      "backlinks": 7,
+      "links": 11,
+      "excerpt": "Agency Collapse Agency Collapse is a condition in which civilization's collective productive and intellectual capabilities increase while the meaningful capacity of its participants to determine their own lives diminishes. The contraction is sustained and stru"
+    },
+    {
+      "id": "agency-centered-transhumanism",
+      "title": "Agency-Centered Transhumanism",
+      "category": "Inclusionism Core",
+      "backlinks": 2,
+      "links": 5,
+      "excerpt": "Agency-Centered Transhumanism Enhancement is valuable when it expands practical options for the people and communities whose lives it changes. Evaluate access, informed consent, the ability to refuse or reverse a change, control over data, and continuing acces"
+    },
+    {
       "id": "agency",
       "title": "Agency",
       "category": "Inclusionism Core",
-      "backlinks": 45,
-      "links": 11,
+      "backlinks": 50,
+      "links": 15,
       "excerpt": "Agency Definition The capacity of an agent to influence reality through decisions, actions, participation, adaptation, or self-determination. --- Inclusionist Perspective Agency is one of the primary expressions of value. Value becomes meaningful when agents p"
     },
     {
@@ -370,6 +394,14 @@
       "backlinks": 1,
       "links": 6,
       "excerpt": "Algorithmic Stratification Definition The distribution of visibility, opportunity, legitimacy, participation, and influence through algorithmic systems. --- Inclusionist Perspective Algorithms increasingly shape civilization-scale participation structures. ---"
+    },
+    {
+      "id": "artificial-operational-agency",
+      "title": "Artificial Operational Agency",
+      "category": "Inclusionism Core",
+      "backlinks": 5,
+      "links": 5,
+      "excerpt": "Artificial Operational Agency An artificial system exercises operational agency when it can select and execute consequential actions under objectives with some discretion over the means. Scope depends on persistence, authority, access to resources, reversibili"
     },
     {
       "id": "automation",
@@ -431,9 +463,17 @@
       "id": "collapse",
       "title": "Collapse",
       "category": "Inclusionism Core",
-      "backlinks": 3,
-      "links": 5,
-      "excerpt": "Collapse Definition The breakdown of coordinated participation within complex systems. --- Inclusionist Perspective Civilizations collapse when coordination, trust, and adaptive participation degrade beyond recovery thresholds. --- Relationships - Entropy - Fr"
+      "backlinks": 4,
+      "links": 6,
+      "excerpt": "Collapse Definition The breakdown of coordinated participation within complex systems. --- Inclusionist Perspective Civilizations collapse when coordination, trust, and adaptive participation degrade beyond recovery thresholds. Agency Collapse identifies a dis"
+    },
+    {
+      "id": "collective-operational-agency",
+      "title": "Collective Operational Agency",
+      "category": "Inclusionism Core",
+      "backlinks": 5,
+      "links": 6,
+      "excerpt": "Collective Operational Agency A cooperative, public institution, or human-machine organization can act through coordinated roles, rules, and resources. Its operational capacity can exceed what any member could exercise individually. Collective action does not "
     },
     {
       "id": "community",
@@ -463,15 +503,15 @@
       "id": "consciousness",
       "title": "Consciousness",
       "category": "Inclusionism Core",
-      "backlinks": 7,
-      "links": 6,
-      "excerpt": "Consciousness Definition The capacity of a system to recognize, interpret, and integrate meaningful state changes. --- Inclusionist Perspective Value requires recognition by conscious systems. Clarification Inclusionism does not use consciousness primarily in "
+      "backlinks": 8,
+      "links": 8,
+      "excerpt": "Consciousness Definition Consciousness concerns subjective experience. The capacity to recognize, interpret, and integrate meaningful state changes describes functions that can be studied independently of whether a system experiences them. --- Inclusionist Per"
     },
     {
       "id": "contextual-legitimacy-and-relational-interpretation",
       "title": "Contextual Legitimacy and Relational Interpretation",
       "category": "Inclusionism Core",
-      "backlinks": 17,
+      "backlinks": 19,
       "links": 17,
       "excerpt": "Contextual Legitimacy and Relational Interpretation Definition The disciplined evaluation of an Interaction through the perspectives of its participants and observers, the available evidence, the power exercised, the consequences produced, and the resulting di"
     },
@@ -607,7 +647,7 @@
       "id": "dignity-satire-and-consequential-ridicule",
       "title": "Dignity, Satire, and Consequential Ridicule",
       "category": "Inclusionism Core",
-      "backlinks": 4,
+      "backlinks": 5,
       "links": 14,
       "excerpt": "Dignity, Satire, and Consequential Ridicule Definition An Inclusionist application for evaluating satire and ridicule through intrinsic dignity, public accountability, the exercise of power, and the consequences experienced by people beyond the intended target"
     },
@@ -743,7 +783,7 @@
       "id": "human-enhancement",
       "title": "Human Enhancement",
       "category": "Inclusionism Core",
-      "backlinks": 5,
+      "backlinks": 6,
       "links": 7,
       "excerpt": "Human Enhancement Definition Technological augmentation of human cognitive, biological, or physical capacities. --- Inclusionist Perspective Enhancement technologies should expand equitable participation rather than deepen stratification. Agents use technology"
     },
@@ -808,7 +848,7 @@
       "title": "Inclusionism Canon v1.0",
       "category": "Inclusionism Core",
       "backlinks": 0,
-      "links": 41,
+      "links": 50,
       "excerpt": "Inclusionism Canon v1.0 Foundational Axiom We have intrinsic value. We derive that value through our interactions with one another. We are entitled to equity in the value that proliferates from those interactions. --- Inclusionist Social Dynamic Interaction → "
     },
     {
@@ -860,6 +900,14 @@
       "excerpt": "Informational Inequality Definition Unequal access to information, informational infrastructure, interpretation capacity, visibility, technological leverage, and network participation. --- Inclusionist Perspective Informational inequality increasingly shapes c"
     },
     {
+      "id": "informational-nonappropriation",
+      "title": "Informational Nonappropriation",
+      "category": "Inclusionism Core",
+      "backlinks": 5,
+      "links": 5,
+      "excerpt": "Informational Nonappropriation Recognition is not permission. Understanding is not ownership. The ability to observe, infer, predict, or reproduce information about another being does not itself authorize collection, commercialization, or control. Legitimate u"
+    },
+    {
       "id": "innovation-incentives",
       "title": "Innovation Incentives",
       "category": "Inclusionism Core",
@@ -887,7 +935,7 @@
       "id": "interaction",
       "title": "Interaction",
       "category": "Inclusionism Core",
-      "backlinks": 10,
+      "backlinks": 11,
       "links": 8,
       "excerpt": "Interaction Definition The exchange, influence, observation, participation, or relationship between agents, systems, or environments. --- Inclusionist Perspective Interaction is the mechanism through which value emerges. Without interaction there can be existe"
     },
@@ -967,7 +1015,7 @@
       "id": "ownership-concentration",
       "title": "Ownership Concentration",
       "category": "Inclusionism Core",
-      "backlinks": 2,
+      "backlinks": 3,
       "links": 10,
       "excerpt": "Ownership Concentration Definition The accumulation of ownership, productive assets, informational infrastructure, technological leverage, or coordination power within a relatively small portion of civilization. --- Inclusionist Perspective Ownership concentra"
     },
@@ -1031,17 +1079,33 @@
       "id": "relational-attribution",
       "title": "Relational Attribution",
       "category": "Inclusionism Core",
-      "backlinks": 14,
+      "backlinks": 17,
       "links": 13,
       "excerpt": "Relational Attribution Definition The process of identifying and understanding the contributions of individual agents within systems where value emerges through interaction. --- Inclusionist Perspective Relational value does not eliminate individual contributi"
+    },
+    {
+      "id": "relational-legibility",
+      "title": "Relational Legibility",
+      "category": "Inclusionism Core",
+      "backlinks": 3,
+      "links": 4,
+      "excerpt": "Relational Legibility Relational legibility is the capacity to perceive or infer previously inaccessible relationships, contributions, or consequences. It can help institutions recognize overlooked work and help researchers interpret unfamiliar forms of commun"
+    },
+    {
+      "id": "relational-theory-of-contributor-ownership",
+      "title": "Relational Theory of Contributor Ownership",
+      "category": "Inclusionism Core",
+      "backlinks": 5,
+      "links": 5,
+      "excerpt": "Relational Theory of Contributor Ownership Contributors should own what they contribute to. In jointly productive systems, legitimate claims can attach to defined works, assets, revenue, or governance rights. Relational Attribution identifies meaningful contri"
     },
     {
       "id": "religious-freedom",
       "title": "Religious Freedom",
       "category": "Inclusionism Core",
       "backlinks": 1,
-      "links": 5,
-      "excerpt": "Religious Freedom Definition The freedom of individuals and communities to develop, practice, interpret, and participate in systems of spiritual meaning. --- Inclusionist Perspective Plural meaning systems increase civilizational diversity and adaptive resilie"
+      "links": 9,
+      "excerpt": "Religious Freedom Definition The freedom of individuals and communities to develop, practice, interpret, question, change, leave, or decline systems of spiritual meaning without coercion. --- Inclusionist Perspective Plural meaning systems increase civilizatio"
     },
     {
       "id": "resilience",
@@ -1055,7 +1119,7 @@
       "id": "self-sovereignty",
       "title": "Self Sovereignty",
       "category": "Inclusionism Core",
-      "backlinks": 14,
+      "backlinks": 17,
       "links": 11,
       "excerpt": "Self Sovereignty Definition The capacity of individuals or systems to maintain agency, identity, and participatory autonomy within broader networks. --- Inclusionist Perspective Healthy civilizations balance collective coordination with individual sovereignty."
     },
@@ -1095,7 +1159,7 @@
       "id": "technological-constructivism",
       "title": "Technological Constructivism",
       "category": "Inclusionism Core",
-      "backlinks": 11,
+      "backlinks": 12,
       "links": 19,
       "excerpt": "Technological Constructivism Definition The recursive process through which agents construct technologies and technologies reconstruct the conditions under which agents act. --- Inclusionist Perspective Technology is neither an autonomous force that simply det"
     },
@@ -1114,6 +1178,14 @@
       "backlinks": 2,
       "links": 5,
       "excerpt": "Terms of Trust Definition Shared agreements governing informational exchange, participation, transparency, and coordination within systems. --- Inclusionist Perspective Future societies require trust architectures rather than purely coercive governance systems"
+    },
+    {
+      "id": "the-intelligence-curse",
+      "title": "The Intelligence Curse",
+      "category": "Inclusionism Core",
+      "backlinks": 3,
+      "links": 4,
+      "excerpt": "The Intelligence Curse In his [StarTalk conversation on AI alignment](https://www.youtube.com/watch?v=4Id5aTlYkHg), Aza Raskin uses the resource-curse analogy to ask what happens when institutions increasingly rely on machine intelligence and face weaker incen"
     },
     {
       "id": "the-problem-isnt-identity",
@@ -1235,6 +1307,14 @@
     },
     {
       "source": "ai-governance",
+      "target": "agency-alignment"
+    },
+    {
+      "source": "ai-governance",
+      "target": "the-intelligence-curse"
+    },
+    {
+      "source": "ai-governance",
       "target": "technological-constructivism"
     },
     {
@@ -1330,8 +1410,112 @@
       "target": "participation"
     },
     {
+      "source": "agency-alignment",
+      "target": "artificial-operational-agency"
+    },
+    {
+      "source": "agency-alignment",
+      "target": "collective-operational-agency"
+    },
+    {
+      "source": "agency-alignment",
+      "target": "ai-governance"
+    },
+    {
+      "source": "agency-alignment",
+      "target": "informational-nonappropriation"
+    },
+    {
+      "source": "agency-alignment",
+      "target": "agency"
+    },
+    {
+      "source": "agency-alignment",
+      "target": "agency-collapse"
+    },
+    {
+      "source": "agency-collapse",
+      "target": "collapse"
+    },
+    {
+      "source": "agency-collapse",
+      "target": "interaction"
+    },
+    {
+      "source": "agency-collapse",
+      "target": "recognition"
+    },
+    {
+      "source": "agency-collapse",
+      "target": "relational-attribution"
+    },
+    {
+      "source": "agency-collapse",
+      "target": "relational-theory-of-contributor-ownership"
+    },
+    {
+      "source": "agency-collapse",
+      "target": "agency"
+    },
+    {
+      "source": "agency-collapse",
+      "target": "belonging"
+    },
+    {
+      "source": "agency-collapse",
+      "target": "ownership-concentration"
+    },
+    {
+      "source": "agency-collapse",
+      "target": "intelligence-ownership"
+    },
+    {
+      "source": "agency-collapse",
+      "target": "agency-alignment"
+    },
+    {
+      "source": "agency-collapse",
+      "target": "the-intelligence-curse"
+    },
+    {
+      "source": "agency-centered-transhumanism",
+      "target": "agency"
+    },
+    {
+      "source": "agency-centered-transhumanism",
+      "target": "human-enhancement"
+    },
+    {
+      "source": "agency-centered-transhumanism",
+      "target": "technological-constructivism"
+    },
+    {
+      "source": "agency-centered-transhumanism",
+      "target": "self-sovereignty"
+    },
+    {
+      "source": "agency-centered-transhumanism",
+      "target": "agency-collapse"
+    },
+    {
       "source": "agency",
       "target": "value"
+    },
+    {
+      "source": "agency",
+      "target": "artificial-operational-agency"
+    },
+    {
+      "source": "agency",
+      "target": "collective-operational-agency"
+    },
+    {
+      "source": "agency",
+      "target": "agency-centered-transhumanism"
+    },
+    {
+      "source": "agency",
+      "target": "agency-collapse"
     },
     {
       "source": "agency",
@@ -1396,6 +1580,26 @@
     {
       "source": "algorithmic-stratification",
       "target": "participation"
+    },
+    {
+      "source": "artificial-operational-agency",
+      "target": "consciousness"
+    },
+    {
+      "source": "artificial-operational-agency",
+      "target": "personhood"
+    },
+    {
+      "source": "artificial-operational-agency",
+      "target": "collective-operational-agency"
+    },
+    {
+      "source": "artificial-operational-agency",
+      "target": "agency-alignment"
+    },
+    {
+      "source": "artificial-operational-agency",
+      "target": "ai-governance"
     },
     {
       "source": "automation",
@@ -1755,6 +1959,10 @@
     },
     {
       "source": "collapse",
+      "target": "agency-collapse"
+    },
+    {
+      "source": "collapse",
       "target": "entropy"
     },
     {
@@ -1820,6 +2028,30 @@
     {
       "source": "collective-intelligence",
       "target": "civilization"
+    },
+    {
+      "source": "collective-operational-agency",
+      "target": "agency"
+    },
+    {
+      "source": "collective-operational-agency",
+      "target": "relational-attribution"
+    },
+    {
+      "source": "collective-operational-agency",
+      "target": "participation"
+    },
+    {
+      "source": "collective-operational-agency",
+      "target": "collective-intelligence"
+    },
+    {
+      "source": "collective-operational-agency",
+      "target": "artificial-operational-agency"
+    },
+    {
+      "source": "collective-operational-agency",
+      "target": "agency-collapse"
     },
     {
       "source": "community",
@@ -1912,6 +2144,14 @@
     {
       "source": "consciousness",
       "target": "identity"
+    },
+    {
+      "source": "consciousness",
+      "target": "artificial-operational-agency"
+    },
+    {
+      "source": "consciousness",
+      "target": "collective-operational-agency"
     },
     {
       "source": "contextual-legitimacy-and-relational-interpretation",
@@ -3411,6 +3651,10 @@
     },
     {
       "source": "inclusionism-canon-v10-moc",
+      "target": "agency-collapse"
+    },
+    {
+      "source": "inclusionism-canon-v10-moc",
       "target": "identity"
     },
     {
@@ -3448,6 +3692,18 @@
     {
       "source": "inclusionism-canon-v10-moc",
       "target": "relational-attribution"
+    },
+    {
+      "source": "inclusionism-canon-v10-moc",
+      "target": "relational-theory-of-contributor-ownership"
+    },
+    {
+      "source": "inclusionism-canon-v10-moc",
+      "target": "informational-nonappropriation"
+    },
+    {
+      "source": "inclusionism-canon-v10-moc",
+      "target": "relational-legibility"
     },
     {
       "source": "inclusionism-canon-v10-moc",
@@ -3531,6 +3787,22 @@
     },
     {
       "source": "inclusionism-canon-v10-moc",
+      "target": "artificial-operational-agency"
+    },
+    {
+      "source": "inclusionism-canon-v10-moc",
+      "target": "collective-operational-agency"
+    },
+    {
+      "source": "inclusionism-canon-v10-moc",
+      "target": "agency-alignment"
+    },
+    {
+      "source": "inclusionism-canon-v10-moc",
+      "target": "the-intelligence-curse"
+    },
+    {
+      "source": "inclusionism-canon-v10-moc",
       "target": "personhood"
     },
     {
@@ -3540,6 +3812,10 @@
     {
       "source": "inclusionism-canon-v10-moc",
       "target": "citizenship"
+    },
+    {
+      "source": "inclusionism-canon-v10-moc",
+      "target": "agency-centered-transhumanism"
     },
     {
       "source": "inclusionism-canon-v10-moc",
@@ -3748,6 +4024,26 @@
     {
       "source": "informational-inequality",
       "target": "digital-divide"
+    },
+    {
+      "source": "informational-nonappropriation",
+      "target": "relational-legibility"
+    },
+    {
+      "source": "informational-nonappropriation",
+      "target": "recognition"
+    },
+    {
+      "source": "informational-nonappropriation",
+      "target": "relational-theory-of-contributor-ownership"
+    },
+    {
+      "source": "informational-nonappropriation",
+      "target": "personal-data"
+    },
+    {
+      "source": "informational-nonappropriation",
+      "target": "self-sovereignty"
     },
     {
       "source": "innovation-incentives",
@@ -4343,6 +4639,10 @@
     },
     {
       "source": "ownership",
+      "target": "relational-theory-of-contributor-ownership"
+    },
+    {
+      "source": "ownership",
       "target": "participation"
     },
     {
@@ -4751,6 +5051,14 @@
     },
     {
       "source": "recognition",
+      "target": "relational-legibility"
+    },
+    {
+      "source": "recognition",
+      "target": "informational-nonappropriation"
+    },
+    {
+      "source": "recognition",
       "target": "contextual-legitimacy-and-relational-interpretation"
     },
     {
@@ -4838,6 +5146,62 @@
       "target": "recognition"
     },
     {
+      "source": "relational-legibility",
+      "target": "recognition"
+    },
+    {
+      "source": "relational-legibility",
+      "target": "informational-nonappropriation"
+    },
+    {
+      "source": "relational-legibility",
+      "target": "contextual-legitimacy-and-relational-interpretation"
+    },
+    {
+      "source": "relational-legibility",
+      "target": "agency-alignment"
+    },
+    {
+      "source": "relational-theory-of-contributor-ownership",
+      "target": "relational-attribution"
+    },
+    {
+      "source": "relational-theory-of-contributor-ownership",
+      "target": "ownership"
+    },
+    {
+      "source": "relational-theory-of-contributor-ownership",
+      "target": "universal-basic-ownership"
+    },
+    {
+      "source": "relational-theory-of-contributor-ownership",
+      "target": "intelligence-ownership"
+    },
+    {
+      "source": "relational-theory-of-contributor-ownership",
+      "target": "informational-nonappropriation"
+    },
+    {
+      "source": "religious-freedom",
+      "target": "agency"
+    },
+    {
+      "source": "religious-freedom",
+      "target": "individual-liberty"
+    },
+    {
+      "source": "religious-freedom",
+      "target": "pluralism"
+    },
+    {
+      "source": "religious-freedom",
+      "target": "contextual-legitimacy-and-relational-interpretation"
+    },
+    {
+      "source": "religious-freedom",
+      "target": "dignity-satire-and-consequential-ridicule"
+    },
+    {
       "source": "religious-freedom",
       "target": "meaning"
     },
@@ -4851,11 +5215,7 @@
     },
     {
       "source": "religious-freedom",
-      "target": "individual-liberty"
-    },
-    {
-      "source": "religious-freedom",
-      "target": "pluralism"
+      "target": "self-sovereignty"
     },
     {
       "source": "resilience",
@@ -5252,6 +5612,22 @@
     {
       "source": "terms-of-trust",
       "target": "networks"
+    },
+    {
+      "source": "the-intelligence-curse",
+      "target": "intelligence-ownership"
+    },
+    {
+      "source": "the-intelligence-curse",
+      "target": "relational-theory-of-contributor-ownership"
+    },
+    {
+      "source": "the-intelligence-curse",
+      "target": "agency-collapse"
+    },
+    {
+      "source": "the-intelligence-curse",
+      "target": "agency-alignment"
     },
     {
       "source": "the-problem-isnt-identity",

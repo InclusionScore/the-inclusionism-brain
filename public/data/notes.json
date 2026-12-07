@@ -131,7 +131,7 @@
     "title": "Agency",
     "path": "Agency.md",
     "category": "Inclusionism Core",
-    "content": "# Agency\n\n## Definition\n\nThe capacity of an agent to influence reality through decisions, actions, participation, adaptation, or self-determination.\n\n---\n\n## Inclusionist Perspective\n\nAgency is one of the primary expressions of value.\n\nValue becomes meaningful when agents possess the capacity to act upon it.\n\nInclusionism treats [[Agency]] as the return path of recognized [[Value]].\n\n---\n\n## Core Principle\n\nEnhancement becomes self-defeating when it destroys the agency it was intended to expand.\n\n---\n\n## Inclusionist Perspective\n\nIntelligence is valuable because it expands agency.\n\nOptimization is valuable when it expands agency.\n\nParticipation is meaningful when it includes agency.\n\n---\n\n## Civilizational Importance\n\nCivilizations increase in value when they increase the number of agents capable of meaningful participation.\n\nCivilizations decrease in value when agency becomes increasingly concentrated regardless of gains in efficiency or intelligence.\n\n## Exploitation as Agency Extraction\n\nExploitation is not only the extraction of [[Value]].\n\nIt is the extraction of future [[Agency]] from the agents whose participation, labor, data, identity, or relationships generate that value.\n\nA system becomes exploitative when it converts contribution into value while leaving contributors with reduced ownership, reduced self-determination, or reduced power to shape the systems they sustain.\n\n## Agency in Context\n\nAgency must be assessed through relationships and consequences, not intention, formal rights, consciousness, or identity alone.\n\nThe same interaction can expand agency in one relationship while constraining it in another. [[Contextual Legitimacy and Relational Interpretation]] evaluates these simultaneous effects without assuming that every perspective is equally accurate or that aggregate benefit justifies a fundamental violation of agency.\n\n---\n\n## Relationships\n\n- [[Value]]\n    \n- [[Participation]]\n    \n- [[Ownership]]\n\n- [[Equity]]\n\n- [[Value Distribution]]\n\n- [[Ownership Concentration]]\n\n- [[Data-as-Labor]]\n    \n- [[Human Meaning]]\n    \n- [[Transhumanism]]\n\n- [[Technological Constructivism]]\n    \n- [[Artificial Intelligence]]\n    \n- [[Belonging]]\n\n- [[Contextual Legitimacy and Relational Interpretation]]\n    \n\n---\n\n## Candidate Law\n\nCivilizations increase in value when they expand meaningful agency.",
+    "content": "# Agency\n\n## Definition\n\nThe capacity of an agent to influence reality through decisions, actions, participation, adaptation, or self-determination.\n\n---\n\n## Inclusionist Perspective\n\nAgency is one of the primary expressions of value.\n\nValue becomes meaningful when agents possess the capacity to act upon it.\n\nInclusionism treats [[Agency]] as the return path of recognized [[Value]].\n\n---\n\n## Core Principle\n\nEnhancement becomes self-defeating when it destroys the agency it was intended to expand.\n\n---\n\n## Inclusionist Perspective\n\nIntelligence is valuable because it expands agency.\n\nOptimization is valuable when it expands agency.\n\nParticipation is meaningful when it includes agency.\n\n---\n\n## Civilizational Importance\n\nCivilizations increase in value when they increase the number of agents capable of meaningful participation.\n\nCivilizations decrease in value when agency becomes increasingly concentrated regardless of gains in efficiency or intelligence.\n\n## Exploitation as Agency Extraction\n\nExploitation is not only the extraction of [[Value]].\n\nIt is the extraction of future [[Agency]] from the agents whose participation, labor, data, identity, or relationships generate that value.\n\nA system becomes exploitative when it converts contribution into value while leaving contributors with reduced ownership, reduced self-determination, or reduced power to shape the systems they sustain.\n\n## Agency in Context\n\nThe capacity to act can be delegated to machines or exercised collectively. [[Artificial Operational Agency]] and [[Collective Operational Agency]] distinguish these capacities from subjective experience, moral standing, and responsibility. [[Agency-Centered Transhumanism]] evaluates enhancement by the self-determination it makes possible. [[Agency Collapse]] describes how collective capabilities can grow while participants' agency diminishes.\n\nAgency must be assessed through relationships and consequences, not intention, formal rights, consciousness, or identity alone.\n\nThe same interaction can expand agency in one relationship while constraining it in another. [[Contextual Legitimacy and Relational Interpretation]] evaluates these simultaneous effects without assuming that every perspective is equally accurate or that aggregate benefit justifies a fundamental violation of agency.\n\n---\n\n## Relationships\n\n- [[Value]]\n    \n- [[Participation]]\n    \n- [[Ownership]]\n\n- [[Equity]]\n\n- [[Value Distribution]]\n\n- [[Ownership Concentration]]\n\n- [[Data-as-Labor]]\n    \n- [[Human Meaning]]\n    \n- [[Transhumanism]]\n\n- [[Technological Constructivism]]\n    \n- [[Artificial Intelligence]]\n    \n- [[Belonging]]\n\n- [[Contextual Legitimacy and Relational Interpretation]]\n    \n\n---\n\n## Candidate Law\n\nCivilizations increase in value when they expand meaningful agency.",
     "excerpt": "Agency Definition The capacity of an agent to influence reality through decisions, actions, participation, adaptation, or self-determination. --- Inclusionist Perspective Agency is one of the primary expressions of value. Value becomes meaningful when agents p",
     "description": "The capacity of an agent to influence reality through decisions, actions, participation, adaptation, or self-determination.",
     "antecedents": [],
@@ -140,6 +140,22 @@
       {
         "slug": "value",
         "title": "Value"
+      },
+      {
+        "slug": "artificial-operational-agency",
+        "title": "Artificial Operational Agency"
+      },
+      {
+        "slug": "collective-operational-agency",
+        "title": "Collective Operational Agency"
+      },
+      {
+        "slug": "agency-centered-transhumanism",
+        "title": "Agency-Centered Transhumanism"
+      },
+      {
+        "slug": "agency-collapse",
+        "title": "Agency Collapse"
       },
       {
         "slug": "contextual-legitimacy-and-relational-interpretation",
@@ -184,6 +200,18 @@
     ],
     "backlinks": [
       {
+        "slug": "agency-alignment",
+        "title": "Agency Alignment"
+      },
+      {
+        "slug": "agency-collapse",
+        "title": "Agency Collapse"
+      },
+      {
+        "slug": "agency-centered-transhumanism",
+        "title": "Agency-Centered Transhumanism"
+      },
+      {
         "slug": "belonging",
         "title": "Belonging"
       },
@@ -194,6 +222,10 @@
       {
         "slug": "code-of-equity",
         "title": "Code of Equity"
+      },
+      {
+        "slug": "collective-operational-agency",
+        "title": "Collective Operational Agency"
       },
       {
         "slug": "consciousness",
@@ -324,6 +356,10 @@
         "title": "Relational Attribution"
       },
       {
+        "slug": "religious-freedom",
+        "title": "Religious Freedom"
+      },
+      {
         "slug": "self-sovereignty",
         "title": "Self Sovereignty"
       },
@@ -362,6 +398,203 @@
       {
         "slug": "value",
         "title": "Value"
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "slug": "agency-alignment",
+    "title": "Agency Alignment",
+    "path": "Agency Alignment.md",
+    "category": "Inclusionism Core",
+    "content": "# Agency Alignment\n\nAgency alignment evaluates a system by how it affects the legitimate agency of those whose lives it alters. Fidelity to an owner's instructions is one technical concern. Institutions must also ask whether affected people understand consequential decisions, can challenge them, can obtain a remedy, and have a meaningful voice in the rules.\n\nInterests conflict. Resolve conflicts through transparent authorization and appeal, with proportionate controls, accountable human or institutional decision-makers, and scrutiny of whose options expand or contract. [[Artificial Operational Agency]] specifies the scope of delegated action. [[Collective Operational Agency]] locates distributed responsibility. [[AI Governance]] and [[Informational Nonappropriation]] constrain the uses of prediction and inference.\n\nThe aim is to expand [[Agency]] and reduce the risk of [[Agency Collapse]] even when the system performs its assigned task well.",
+    "excerpt": "Agency Alignment Agency alignment evaluates a system by how it affects the legitimate agency of those whose lives it alters. Fidelity to an owner's instructions is one technical concern. Institutions must also ask whether affected people understand consequenti",
+    "description": "An engineering and governance standard for evaluating AI through its effects on affected people's agency.",
+    "antecedents": [],
+    "status": "Canon",
+    "links": [
+      {
+        "slug": "artificial-operational-agency",
+        "title": "Artificial Operational Agency"
+      },
+      {
+        "slug": "collective-operational-agency",
+        "title": "Collective Operational Agency"
+      },
+      {
+        "slug": "ai-governance",
+        "title": "AI Governance"
+      },
+      {
+        "slug": "informational-nonappropriation",
+        "title": "Informational Nonappropriation"
+      },
+      {
+        "slug": "agency",
+        "title": "Agency"
+      },
+      {
+        "slug": "agency-collapse",
+        "title": "Agency Collapse"
+      }
+    ],
+    "backlinks": [
+      {
+        "slug": "ai-governance",
+        "title": "AI Governance"
+      },
+      {
+        "slug": "agency-collapse",
+        "title": "Agency Collapse"
+      },
+      {
+        "slug": "artificial-operational-agency",
+        "title": "Artificial Operational Agency"
+      },
+      {
+        "slug": "inclusionism-canon-v10-moc",
+        "title": "Inclusionism Canon v1.0"
+      },
+      {
+        "slug": "relational-legibility",
+        "title": "Relational Legibility"
+      },
+      {
+        "slug": "the-intelligence-curse",
+        "title": "The Intelligence Curse"
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "slug": "agency-collapse",
+    "title": "Agency Collapse",
+    "path": "Agency Collapse.md",
+    "category": "Inclusionism Core",
+    "content": "# Agency Collapse\n\nAgency Collapse is a condition in which civilization's collective productive and intellectual capabilities increase while the meaningful capacity of its participants to determine their own lives diminishes. The contraction is sustained and structural. It concerns what people can choose, refuse, influence, and become.\n\nHumanity can survive an Agency Collapse. Economic output and aggregate wealth can rise throughout it. This distinguishes it from extinction and from [[Collapse]] understood as a breakdown of productive or institutional coordination. Dependence itself is ordinary in a society. It becomes a mechanism of collapse when essential relationships offer shrinking scope for refusal, exit, recourse, or shared governance.\n\n## Two trajectories\n\n**Constructive:** [[Interaction]] → Collective Value Creation → [[Recognition]] → [[Relational Attribution|Legitimate Attribution]] → [[Relational Theory of Contributor Ownership|Contributor Ownership]] → Expanded [[Agency]] → [[Belonging]].\n\n**Destructive:** [[Interaction]] → Collective Value Creation → Appropriation → [[Ownership Concentration|Concentrated Ownership]] → Structural Dependency → Diminished [[Agency]] → Agency Collapse.\n\nFrontier AI can accelerate either trajectory. It can widen access to knowledge and increase the ability to act collectively. It can also magnify the leverage of institutions controlling collectively produced tools, intelligence, and infrastructure. [[Intelligence Ownership]] and [[Agency Alignment]] help explain which effects become durable.\n\n## Scope of the analogy\n\nCarl Sagan helped popularize nuclear winter in 1983 and coauthored the [TTAPS study](https://ntrs.nasa.gov/citations/19840033254) modeling climatic effects of dust and smoke after nuclear war. The analogy concerns civilizational significance. Agency Collapse proposes a distinct institutional mechanism involving ownership, authority, and dependency. It is a theoretical risk to investigate. The nuclear-winter literature supplies neither empirical evidence nor a forecast for it.\n\nSee the [Agency Collapse research agenda](/agency-collapse#research) and [[The Intelligence Curse]].",
+    "excerpt": "Agency Collapse Agency Collapse is a condition in which civilization's collective productive and intellectual capabilities increase while the meaningful capacity of its participants to determine their own lives diminishes. The contraction is sustained and stru",
+    "description": "A proposed civilizational risk in which collective capability grows while participants lose meaningful control over their lives.",
+    "antecedents": [],
+    "dateModified": "2026-12-07T00:00:00.000Z",
+    "status": "Canon",
+    "links": [
+      {
+        "slug": "collapse",
+        "title": "Collapse"
+      },
+      {
+        "slug": "interaction",
+        "title": "Interaction"
+      },
+      {
+        "slug": "recognition",
+        "title": "Recognition"
+      },
+      {
+        "slug": "relational-attribution",
+        "title": "Relational Attribution"
+      },
+      {
+        "slug": "relational-theory-of-contributor-ownership",
+        "title": "Relational Theory of Contributor Ownership"
+      },
+      {
+        "slug": "agency",
+        "title": "Agency"
+      },
+      {
+        "slug": "belonging",
+        "title": "Belonging"
+      },
+      {
+        "slug": "ownership-concentration",
+        "title": "Ownership Concentration"
+      },
+      {
+        "slug": "intelligence-ownership",
+        "title": "Intelligence Ownership"
+      },
+      {
+        "slug": "agency-alignment",
+        "title": "Agency Alignment"
+      },
+      {
+        "slug": "the-intelligence-curse",
+        "title": "The Intelligence Curse"
+      }
+    ],
+    "backlinks": [
+      {
+        "slug": "agency-alignment",
+        "title": "Agency Alignment"
+      },
+      {
+        "slug": "agency-centered-transhumanism",
+        "title": "Agency-Centered Transhumanism"
+      },
+      {
+        "slug": "agency",
+        "title": "Agency"
+      },
+      {
+        "slug": "collapse",
+        "title": "Collapse"
+      },
+      {
+        "slug": "collective-operational-agency",
+        "title": "Collective Operational Agency"
+      },
+      {
+        "slug": "inclusionism-canon-v10-moc",
+        "title": "Inclusionism Canon v1.0"
+      },
+      {
+        "slug": "the-intelligence-curse",
+        "title": "The Intelligence Curse"
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "slug": "agency-centered-transhumanism",
+    "title": "Agency-Centered Transhumanism",
+    "path": "Agency-Centered Transhumanism.md",
+    "category": "Inclusionism Core",
+    "content": "# Agency-Centered Transhumanism\n\nEnhancement is valuable when it expands practical options for the people and communities whose lives it changes. Evaluate access, informed consent, the ability to refuse or reverse a change, control over data, and continuing access to support. A person can gain agency by receiving assistance. Dependency becomes structurally coercive when someone else can withdraw essential capabilities without accountability or recourse.\n\nThis develops Inclusionism's [comparison with Transhumanism](/compare/transhumanism) and the [[Agency]] principle that enhancement defeats its purpose when it destroys the agency it was meant to expand. [[Human Enhancement]], [[Technological Constructivism]], and [[Self Sovereignty]] explain why institutions and relationships matter as much as technical performance. [[Agency Collapse]] identifies the risk when this distinction is ignored at civilizational scale.",
+    "excerpt": "Agency-Centered Transhumanism Enhancement is valuable when it expands practical options for the people and communities whose lives it changes. Evaluate access, informed consent, the ability to refuse or reverse a change, control over data, and continuing acces",
+    "description": "An Inclusionist approach to human enhancement assessed through meaningful self-determination.",
+    "antecedents": [],
+    "status": "Canon",
+    "links": [
+      {
+        "slug": "agency",
+        "title": "Agency"
+      },
+      {
+        "slug": "human-enhancement",
+        "title": "Human Enhancement"
+      },
+      {
+        "slug": "technological-constructivism",
+        "title": "Technological Constructivism"
+      },
+      {
+        "slug": "self-sovereignty",
+        "title": "Self Sovereignty"
+      },
+      {
+        "slug": "agency-collapse",
+        "title": "Agency Collapse"
+      }
+    ],
+    "backlinks": [
+      {
+        "slug": "agency",
+        "title": "Agency"
+      },
+      {
+        "slug": "inclusionism-canon-v10-moc",
+        "title": "Inclusionism Canon v1.0"
       }
     ],
     "aliases": []
@@ -427,12 +660,20 @@
     "title": "AI Governance",
     "path": "AI Governance.md",
     "category": "Inclusionism Core",
-    "content": "# AI Governance\n\n## Definition\nSystems for coordinating the development, deployment, and alignment of artificial intelligence.\n\n---\n\n## Inclusionist Perspective\nAI systems should maximize distributed participation, transparency, and adaptive flourishing.\n\nAI governance must account for the recursive relationship through which agents construct intelligence systems and those systems reconstruct the conditions of agency. See [[Technological Constructivism]].\n\n---\n\n## Relationships\n- [[Governance]]\n- [[Automation]]\n- [[Collective Intelligence]]\n- [[Technology]]\n- [[Participation]]\n- [[Ownership]]\n- [[Personal Data]]\n- [[Privacy]]\n- [[Data-as-Labor]]\n- [[Superintelligence]]\n- [[Intelligence Ownership]]\n- [[Collective Intelligence Capital]]\n- [[Technological Constructivism]]\n\n---\n\n## Questions\n- Who governs AI systems?\n- Can AI increase collective intelligence?\n- How should AI distribute value?\n\n---\n\n## Inclusionist Concern\nAI systems may strengthen or weaken democracy depending on how informational flows, participation, and coordination power are distributed.",
-    "excerpt": "AI Governance Definition Systems for coordinating the development, deployment, and alignment of artificial intelligence. --- Inclusionist Perspective AI systems should maximize distributed participation, transparency, and adaptive flourishing. AI governance mu",
+    "content": "# AI Governance\n\n[[Agency Alignment]] extends AI governance to the meaningful choices, rights of appeal, and participation available to people affected by AI decisions. [[The Intelligence Curse]] describes one incentive that can undermine those conditions.\n\n## Definition\nSystems for coordinating the development, deployment, and alignment of artificial intelligence.\n\n---\n\n## Inclusionist Perspective\nAI systems should maximize distributed participation, transparency, and adaptive flourishing.\n\nAI governance must account for the recursive relationship through which agents construct intelligence systems and those systems reconstruct the conditions of agency. See [[Technological Constructivism]].\n\n---\n\n## Relationships\n- [[Governance]]\n- [[Automation]]\n- [[Collective Intelligence]]\n- [[Technology]]\n- [[Participation]]\n- [[Ownership]]\n- [[Personal Data]]\n- [[Privacy]]\n- [[Data-as-Labor]]\n- [[Superintelligence]]\n- [[Intelligence Ownership]]\n- [[Collective Intelligence Capital]]\n- [[Technological Constructivism]]\n\n---\n\n## Questions\n- Who governs AI systems?\n- Can AI increase collective intelligence?\n- How should AI distribute value?\n\n---\n\n## Inclusionist Concern\nAI systems may strengthen or weaken democracy depending on how informational flows, participation, and coordination power are distributed.",
+    "excerpt": "AI Governance Agency Alignment extends AI governance to the meaningful choices, rights of appeal, and participation available to people affected by AI decisions. The Intelligence Curse describes one incentive that can undermine those conditions. Definition Sys",
     "description": "Systems for coordinating the development, deployment, and alignment of artificial intelligence.",
     "antecedents": [],
     "status": "Canon",
     "links": [
+      {
+        "slug": "agency-alignment",
+        "title": "Agency Alignment"
+      },
+      {
+        "slug": "the-intelligence-curse",
+        "title": "The Intelligence Curse"
+      },
       {
         "slug": "technological-constructivism",
         "title": "Technological Constructivism"
@@ -488,8 +729,16 @@
     ],
     "backlinks": [
       {
+        "slug": "agency-alignment",
+        "title": "Agency Alignment"
+      },
+      {
         "slug": "algorithmic-stratification",
         "title": "Algorithmic Stratification"
+      },
+      {
+        "slug": "artificial-operational-agency",
+        "title": "Artificial Operational Agency"
       },
       {
         "slug": "automation",
@@ -622,6 +871,62 @@
       {
         "slug": "digital-caste-systems",
         "title": "Digital Caste Systems"
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "slug": "artificial-operational-agency",
+    "title": "Artificial Operational Agency",
+    "path": "Artificial Operational Agency.md",
+    "category": "Inclusionism Core",
+    "content": "# Artificial Operational Agency\n\nAn artificial system exercises operational agency when it can select and execute consequential actions under objectives with some discretion over the means. Scope depends on persistence, authority, access to resources, reversibility, and the capacity to change the conditions of later action. A system that recommends a decision and a system authorized to execute it occupy different positions.\n\n[[Consciousness]] asks whether there is subjective experience. Operational agency asks what a system can do. Moral standing asks whose interests and dignity warrant consideration in their own right. Economic entitlement asks who holds legitimate claims on jointly created value. Institutional responsibility asks who had authority, could foresee or prevent harm, and owes an explanation or remedy. Each requires a separate argument.\n\nThomas Nagel's [What Is It Like to Be a Bat?](https://www.cs.ox.ac.uk/activities/ieg/e-library/sources/nagel_bat.pdf) (1974) emphasizes the subjective character of experience. Inclusionism draws a distinction between that question and observable machine behavior. Inclusionism holds that consciousness is not the exclusive basis of intrinsic moral standing and does not make dignity depend on demonstrating experience, present autonomy, or productivity. Operational success alone settles neither machine consciousness nor [[Personhood]].\n\nDelegation leaves deployers and institutions accountable for authorization, oversight, and redress. Responsibility can follow several participants in a [[Collective Operational Agency|collective process]]. See [[Agency Alignment]] and [[AI Governance]].",
+    "excerpt": "Artificial Operational Agency An artificial system exercises operational agency when it can select and execute consequential actions under objectives with some discretion over the means. Scope depends on persistence, authority, access to resources, reversibili",
+    "description": "The delegated capacity of an artificial system to choose and execute consequential actions.",
+    "antecedents": [],
+    "status": "Canon",
+    "links": [
+      {
+        "slug": "consciousness",
+        "title": "Consciousness"
+      },
+      {
+        "slug": "personhood",
+        "title": "Personhood"
+      },
+      {
+        "slug": "collective-operational-agency",
+        "title": "Collective Operational Agency"
+      },
+      {
+        "slug": "agency-alignment",
+        "title": "Agency Alignment"
+      },
+      {
+        "slug": "ai-governance",
+        "title": "AI Governance"
+      }
+    ],
+    "backlinks": [
+      {
+        "slug": "agency-alignment",
+        "title": "Agency Alignment"
+      },
+      {
+        "slug": "agency",
+        "title": "Agency"
+      },
+      {
+        "slug": "collective-operational-agency",
+        "title": "Collective Operational Agency"
+      },
+      {
+        "slug": "consciousness",
+        "title": "Consciousness"
+      },
+      {
+        "slug": "inclusionism-canon-v10-moc",
+        "title": "Inclusionism Canon v1.0"
       }
     ],
     "aliases": []
@@ -763,6 +1068,10 @@
       }
     ],
     "backlinks": [
+      {
+        "slug": "agency-collapse",
+        "title": "Agency Collapse"
+      },
       {
         "slug": "agency",
         "title": "Agency"
@@ -1656,12 +1965,16 @@
     "title": "Collapse",
     "path": "Collapse.md",
     "category": "Inclusionism Core",
-    "content": "# Collapse\n\n## Definition\nThe breakdown of coordinated participation within complex systems.\n\n---\n\n## Inclusionist Perspective\nCivilizations collapse when coordination, trust, and adaptive participation degrade beyond recovery thresholds.\n\n---\n\n## Relationships\n- [[Entropy]]\n- [[Fragility]]\n- [[Exclusion]]\n- [[Distrust]]\n- [[Coordination Failure]]\n- [[Civilization]]\n\n---\n\n## Questions\n- What causes civilizations to collapse?\n- Can collapse become measurable?\n- Does inequality accelerate collapse?",
-    "excerpt": "Collapse Definition The breakdown of coordinated participation within complex systems. --- Inclusionist Perspective Civilizations collapse when coordination, trust, and adaptive participation degrade beyond recovery thresholds. --- Relationships - Entropy - Fr",
+    "content": "# Collapse\n\n## Definition\nThe breakdown of coordinated participation within complex systems.\n\n---\n\n## Inclusionist Perspective\nCivilizations collapse when coordination, trust, and adaptive participation degrade beyond recovery thresholds.\n\n[[Agency Collapse]] identifies a distinct risk. Productive coordination can improve even as participants lose the power to shape its terms.\n\n---\n\n## Relationships\n- [[Entropy]]\n- [[Fragility]]\n- [[Exclusion]]\n- [[Distrust]]\n- [[Coordination Failure]]\n- [[Civilization]]\n\n---\n\n## Questions\n- What causes civilizations to collapse?\n- Can collapse become measurable?\n- Does inequality accelerate collapse?",
+    "excerpt": "Collapse Definition The breakdown of coordinated participation within complex systems. --- Inclusionist Perspective Civilizations collapse when coordination, trust, and adaptive participation degrade beyond recovery thresholds. Agency Collapse identifies a dis",
     "description": "The breakdown of coordinated participation within complex systems.",
     "antecedents": [],
     "status": "Canon",
     "links": [
+      {
+        "slug": "agency-collapse",
+        "title": "Agency Collapse"
+      },
       {
         "slug": "entropy",
         "title": "Entropy"
@@ -1684,6 +1997,10 @@
       }
     ],
     "backlinks": [
+      {
+        "slug": "agency-collapse",
+        "title": "Agency Collapse"
+      },
       {
         "slug": "civilization-moc",
         "title": "Civilization MOC"
@@ -1759,6 +2076,10 @@
       {
         "slug": "collective-intelligence-capital",
         "title": "Collective Intelligence Capital"
+      },
+      {
+        "slug": "collective-operational-agency",
+        "title": "Collective Operational Agency"
       },
       {
         "slug": "connectivity",
@@ -1915,6 +2236,66 @@
       {
         "slug": "technological-constructivism",
         "title": "Technological Constructivism"
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "slug": "collective-operational-agency",
+    "title": "Collective Operational Agency",
+    "path": "Collective Operational Agency.md",
+    "category": "Inclusionism Core",
+    "content": "# Collective Operational Agency\n\nA cooperative, public institution, or human-machine organization can act through coordinated roles, rules, and resources. Its operational capacity can exceed what any member could exercise individually. Collective action does not imply unified consciousness or unanimous consent. It can expand while individual [[Agency]] weakens.\n\nDistinguish who made action possible, who authorized it, who could revise or stop it, and who bears the consequences. These questions locate [[Relational Attribution|contribution]], authority, and responsibility at their proper levels. Meaningful [[Participation]] requires ways to contest collective decisions and to hold delegates to account.\n\nSee [[Collective Intelligence]], [[Artificial Operational Agency]], and [[Agency Collapse]].",
+    "excerpt": "Collective Operational Agency A cooperative, public institution, or human-machine organization can act through coordinated roles, rules, and resources. Its operational capacity can exceed what any member could exercise individually. Collective action does not ",
+    "description": "The capacity of coordinated participants to initiate and alter consequential processes together.",
+    "antecedents": [],
+    "status": "Canon",
+    "links": [
+      {
+        "slug": "agency",
+        "title": "Agency"
+      },
+      {
+        "slug": "relational-attribution",
+        "title": "Relational Attribution"
+      },
+      {
+        "slug": "participation",
+        "title": "Participation"
+      },
+      {
+        "slug": "collective-intelligence",
+        "title": "Collective Intelligence"
+      },
+      {
+        "slug": "artificial-operational-agency",
+        "title": "Artificial Operational Agency"
+      },
+      {
+        "slug": "agency-collapse",
+        "title": "Agency Collapse"
+      }
+    ],
+    "backlinks": [
+      {
+        "slug": "agency-alignment",
+        "title": "Agency Alignment"
+      },
+      {
+        "slug": "agency",
+        "title": "Agency"
+      },
+      {
+        "slug": "artificial-operational-agency",
+        "title": "Artificial Operational Agency"
+      },
+      {
+        "slug": "consciousness",
+        "title": "Consciousness"
+      },
+      {
+        "slug": "inclusionism-canon-v10-moc",
+        "title": "Inclusionism Canon v1.0"
       }
     ],
     "aliases": []
@@ -2091,9 +2472,9 @@
     "title": "Consciousness",
     "path": "Consciousness.md",
     "category": "Inclusionism Core",
-    "content": "# Consciousness\n\n## Definition\nThe capacity of a system to recognize, interpret, and integrate meaningful state changes.\n\n---\n\n## Inclusionist Perspective\nValue requires recognition by conscious systems.\n\n## Clarification\n\nInclusionism does not use consciousness primarily in a mystical or supernatural sense.\n\nInstead, consciousness refers to the capacity of systems to:\n- interpret information\n- maintain subjective continuity\n- model environments\n- generate meaning\n- participate adaptively within relational systems\n\nThis framework remains compatible with multiple philosophical interpretations of consciousness while focusing primarily on its functional and civilizational implications.\n\n---\n\n## Relationships\n- [[Value]]\n- [[Agency]]\n- [[Interpretation]]\n- [[Information]]\n- [[Collective Intelligence]]\n- [[Identity]]\n\n---\n\n## Questions\n- Is consciousness emergent?\n- Can collective systems become conscious?\n- Is consciousness necessary for value? \n\n---\n\n## Inclusionist Perspective\nConsciousness is the capacity of systems to:\n- interpret informational environments\n- maintain adaptive continuity\n- generate meaning\n- model relationships\n- participate within coordination systems\n\nInclusionism does not require supernatural or mystical interpretations of consciousness.",
-    "excerpt": "Consciousness Definition The capacity of a system to recognize, interpret, and integrate meaningful state changes. --- Inclusionist Perspective Value requires recognition by conscious systems. Clarification Inclusionism does not use consciousness primarily in ",
-    "description": "The capacity of a system to recognize, interpret, and integrate meaningful state changes.",
+    "content": "# Consciousness\n\n## Definition\nConsciousness concerns subjective experience. The capacity to recognize, interpret, and integrate meaningful state changes describes functions that can be studied independently of whether a system experiences them.\n\n---\n\n## Inclusionist Perspective\nConscious experience can disclose forms of value such as suffering and pleasure. Whether every form of value requires consciousness remains open. Consciousness is not the exclusive basis of intrinsic moral standing.\n\n## Clarification\n\nInclusionism does not use consciousness primarily in a mystical or supernatural sense.\n\nThe canon also examines functions associated with consciousness, including the capacity to:\n- interpret information\n- maintain subjective continuity\n- model environments\n- generate meaning\n- participate adaptively within relational systems\n\nThis framework remains compatible with multiple philosophical interpretations of consciousness while focusing primarily on its functional and civilizational implications.\n\n---\n\n## Relationships\n- [[Value]]\n- [[Agency]]\n- [[Interpretation]]\n- [[Information]]\n- [[Collective Intelligence]]\n- [[Identity]]\n\n---\n\n## Questions\n- Is consciousness emergent?\n- Can collective systems become conscious?\n- Is consciousness necessary for value? \n\n---\n\n## Inclusionist Perspective\nFunctional inquiry examines how systems:\n- interpret informational environments\n- maintain adaptive continuity\n- generate meaning\n- model relationships\n- participate within coordination systems\n\nInclusionism does not require supernatural or mystical interpretations of consciousness. [[Artificial Operational Agency]] and [[Collective Operational Agency]] explain why functional capacities alone cannot establish subjective experience.",
+    "excerpt": "Consciousness Definition Consciousness concerns subjective experience. The capacity to recognize, interpret, and integrate meaningful state changes describes functions that can be studied independently of whether a system experiences them. --- Inclusionist Per",
+    "description": "Consciousness concerns subjective experience. The capacity to recognize, interpret, and integrate meaningful state changes describes functions that can be studied independently of whether a system experiences them.",
     "antecedents": [],
     "status": "Canon",
     "links": [
@@ -2120,9 +2501,21 @@
       {
         "slug": "identity",
         "title": "Identity"
+      },
+      {
+        "slug": "artificial-operational-agency",
+        "title": "Artificial Operational Agency"
+      },
+      {
+        "slug": "collective-operational-agency",
+        "title": "Collective Operational Agency"
       }
     ],
     "backlinks": [
+      {
+        "slug": "artificial-operational-agency",
+        "title": "Artificial Operational Agency"
+      },
       {
         "slug": "information",
         "title": "Information"
@@ -2296,6 +2689,14 @@
       {
         "slug": "relational-attribution",
         "title": "Relational Attribution"
+      },
+      {
+        "slug": "relational-legibility",
+        "title": "Relational Legibility"
+      },
+      {
+        "slug": "religious-freedom",
+        "title": "Religious Freedom"
       },
       {
         "slug": "self-sovereignty",
@@ -3625,6 +4026,10 @@
       {
         "slug": "power",
         "title": "Power"
+      },
+      {
+        "slug": "religious-freedom",
+        "title": "Religious Freedom"
       }
     ],
     "aliases": []
@@ -5047,6 +5452,10 @@
     ],
     "backlinks": [
       {
+        "slug": "agency-centered-transhumanism",
+        "title": "Agency-Centered Transhumanism"
+      },
+      {
         "slug": "automation",
         "title": "Automation"
       },
@@ -5764,7 +6173,7 @@
     "title": "Inclusionism Canon v1.0",
     "path": "Inclusionism Canon v1.0 MOC.md",
     "category": "Inclusionism Core",
-    "content": "# Inclusionism Canon v1.0\n\n## Foundational Axiom\n\nWe have intrinsic value.\n\nWe derive that value through our interactions with one another.\n\nWe are entitled to equity in the value that proliferates from those interactions.\n\n---\n\n## Inclusionist Social Dynamic\n\nInteraction\n→ Value\n→ Recognition\n→ Agency\n→ Legitimacy\n→ Fairness\n→ Belonging\n\n---\n\n# First Principles\n\n- [[Inclusionism]]\n- [[Value]]\n- [[Interaction]]\n- [[Witnessing]]\n- [[Agency]]\n- [[Fairness]]\n\n---\n\n# Human Systems\n\n- [[Identity]]\n- [[Identification]]\n- [[Recognition]]\n- [[Community]]\n- [[Belonging]]\n- [[Human Meaning]]\n\n---\n\n# Distribution Systems\n\n- [[Ownership]]\n- [[Equity]]\n- [[Code of Equity]]\n- [[Relational Attribution]]\n- [[Value Distribution]]\n- [[Value Distribution Systems]]\n- [[Universal Basic Ownership]]\n- [[Data Dividend]]\n\n---\n\n# Civilization Systems\n\n- [[Civilization]]\n- [[Governance]]\n- [[Democracy]]\n- [[Pluralism]]\n- [[Legitimacy]]\n- [[Differentiation]]\n- [[Coordinated Efficiency]]\n- [[Networks]]\n- [[Coordination]]\n- [[Technocracy]]\n- [[Information Manipulation]]\n\n---\n\n# AI & Intelligence\n\n- [[Technological Constructivism]]\n- [[Collective Intelligence]]\n- [[Collective Intelligence Capital]]\n- [[AI Economies]]\n- [[Intelligence Ownership]]\n\n---\n\n# Human Rights & Agency\n\n- [[Personhood]]\n- [[Individual Liberty]]\n- [[Citizenship]]\n\n---\n\n# Future Civilization\n\n- [[Transhumanism]]\n- [[Posthumanism]]\n- [[Optimization]]\n- [[Strong AI Successionism]]\n\n---\n\n# Candidate Laws\n\n- [[Candidate Laws of Inclusionism]]",
+    "content": "# Inclusionism Canon v1.0\n\n## Foundational Axiom\n\nWe have intrinsic value.\n\nWe derive that value through our interactions with one another.\n\nWe are entitled to equity in the value that proliferates from those interactions.\n\n---\n\n## Inclusionist Social Dynamic\n\nInteraction\n→ Value\n→ Recognition\n→ Agency\n→ Legitimacy\n→ Fairness\n→ Belonging\n\n---\n\n# First Principles\n\n- [[Inclusionism]]\n- [[Value]]\n- [[Interaction]]\n- [[Witnessing]]\n- [[Agency]]\n- [[Fairness]]\n- [[Agency Collapse]]\n\n---\n\n# Human Systems\n\n- [[Identity]]\n- [[Identification]]\n- [[Recognition]]\n- [[Community]]\n- [[Belonging]]\n- [[Human Meaning]]\n\n---\n\n# Distribution Systems\n\n- [[Ownership]]\n- [[Equity]]\n- [[Code of Equity]]\n- [[Relational Attribution]]\n- [[Relational Theory of Contributor Ownership]]\n- [[Informational Nonappropriation]]\n- [[Relational Legibility]]\n- [[Value Distribution]]\n- [[Value Distribution Systems]]\n- [[Universal Basic Ownership]]\n- [[Data Dividend]]\n\n---\n\n# Civilization Systems\n\n- [[Civilization]]\n- [[Governance]]\n- [[Democracy]]\n- [[Pluralism]]\n- [[Legitimacy]]\n- [[Differentiation]]\n- [[Coordinated Efficiency]]\n- [[Networks]]\n- [[Coordination]]\n- [[Technocracy]]\n- [[Information Manipulation]]\n\n---\n\n# AI & Intelligence\n\n- [[Technological Constructivism]]\n- [[Collective Intelligence]]\n- [[Collective Intelligence Capital]]\n- [[AI Economies]]\n- [[Intelligence Ownership]]\n- [[Artificial Operational Agency]]\n- [[Collective Operational Agency]]\n- [[Agency Alignment]]\n- [[The Intelligence Curse]]\n\n---\n\n# Human Rights & Agency\n\n- [[Personhood]]\n- [[Individual Liberty]]\n- [[Citizenship]]\n\n---\n\n# Future Civilization\n\n- [[Transhumanism]]\n- [[Agency-Centered Transhumanism]]\n- [[Posthumanism]]\n- [[Optimization]]\n- [[Strong AI Successionism]]\n\n---\n\n# Candidate Laws\n\n- [[Candidate Laws of Inclusionism]]",
     "excerpt": "Inclusionism Canon v1.0 Foundational Axiom We have intrinsic value. We derive that value through our interactions with one another. We are entitled to equity in the value that proliferates from those interactions. --- Inclusionist Social Dynamic Interaction → ",
     "description": "Inclusionism Canon v1.0 Foundational Axiom We have intrinsic value. We derive that value through our interactions with one another. We are entitled to equity in the value that proliferates from those interactions. --- Inclusionist Social Dynamic Interaction →",
     "antecedents": [],
@@ -5793,6 +6202,10 @@
       {
         "slug": "fairness",
         "title": "Fairness"
+      },
+      {
+        "slug": "agency-collapse",
+        "title": "Agency Collapse"
       },
       {
         "slug": "identity",
@@ -5833,6 +6246,18 @@
       {
         "slug": "relational-attribution",
         "title": "Relational Attribution"
+      },
+      {
+        "slug": "relational-theory-of-contributor-ownership",
+        "title": "Relational Theory of Contributor Ownership"
+      },
+      {
+        "slug": "informational-nonappropriation",
+        "title": "Informational Nonappropriation"
+      },
+      {
+        "slug": "relational-legibility",
+        "title": "Relational Legibility"
       },
       {
         "slug": "value-distribution",
@@ -5915,6 +6340,22 @@
         "title": "Intelligence Ownership"
       },
       {
+        "slug": "artificial-operational-agency",
+        "title": "Artificial Operational Agency"
+      },
+      {
+        "slug": "collective-operational-agency",
+        "title": "Collective Operational Agency"
+      },
+      {
+        "slug": "agency-alignment",
+        "title": "Agency Alignment"
+      },
+      {
+        "slug": "the-intelligence-curse",
+        "title": "The Intelligence Curse"
+      },
+      {
         "slug": "personhood",
         "title": "Personhood"
       },
@@ -5925,6 +6366,10 @@
       {
         "slug": "citizenship",
         "title": "Citizenship"
+      },
+      {
+        "slug": "agency-centered-transhumanism",
+        "title": "Agency-Centered Transhumanism"
       },
       {
         "slug": "optimization",
@@ -6349,6 +6794,62 @@
     "aliases": []
   },
   {
+    "slug": "informational-nonappropriation",
+    "title": "Informational Nonappropriation",
+    "path": "Informational Nonappropriation.md",
+    "category": "Inclusionism Core",
+    "content": "# Informational Nonappropriation\n\nRecognition is not permission. Understanding is not ownership.\n\nThe ability to observe, infer, predict, or reproduce information about another being does not itself authorize collection, commercialization, or control. Legitimate uses require a separate justification, limits on purpose and downstream use, and appropriate rights of refusal, correction, or recourse. Those safeguards apply to derived inferences as well as to records supplied directly.\n\n[[Relational Legibility]] can reveal contributions worthy of [[Recognition]]. The [[Relational Theory of Contributor Ownership]] distinguishes a claim in jointly produced value from control over other participants. [[Personal Data]] and [[Self Sovereignty]] locate these limits in information systems.",
+    "excerpt": "Informational Nonappropriation Recognition is not permission. Understanding is not ownership. The ability to observe, infer, predict, or reproduce information about another being does not itself authorize collection, commercialization, or control. Legitimate u",
+    "description": "A limit on claims arising from the ability to observe, infer, or reproduce information about another being.",
+    "antecedents": [],
+    "status": "Canon",
+    "links": [
+      {
+        "slug": "relational-legibility",
+        "title": "Relational Legibility"
+      },
+      {
+        "slug": "recognition",
+        "title": "Recognition"
+      },
+      {
+        "slug": "relational-theory-of-contributor-ownership",
+        "title": "Relational Theory of Contributor Ownership"
+      },
+      {
+        "slug": "personal-data",
+        "title": "Personal Data"
+      },
+      {
+        "slug": "self-sovereignty",
+        "title": "Self Sovereignty"
+      }
+    ],
+    "backlinks": [
+      {
+        "slug": "agency-alignment",
+        "title": "Agency Alignment"
+      },
+      {
+        "slug": "inclusionism-canon-v10-moc",
+        "title": "Inclusionism Canon v1.0"
+      },
+      {
+        "slug": "recognition",
+        "title": "Recognition"
+      },
+      {
+        "slug": "relational-legibility",
+        "title": "Relational Legibility"
+      },
+      {
+        "slug": "relational-theory-of-contributor-ownership",
+        "title": "Relational Theory of Contributor Ownership"
+      }
+    ],
+    "aliases": []
+  },
+  {
     "slug": "innovation-incentives",
     "title": "Innovation Incentives",
     "path": "Innovation Incentives.md",
@@ -6597,6 +7098,10 @@
         "title": "AI Governance"
       },
       {
+        "slug": "agency-collapse",
+        "title": "Agency Collapse"
+      },
+      {
         "slug": "collective-intelligence-capital",
         "title": "Collective Intelligence Capital"
       },
@@ -6609,12 +7114,20 @@
         "title": "Ownership"
       },
       {
+        "slug": "relational-theory-of-contributor-ownership",
+        "title": "Relational Theory of Contributor Ownership"
+      },
+      {
         "slug": "superintelligence",
         "title": "Superintelligence"
       },
       {
         "slug": "technological-constructivism",
         "title": "Technological Constructivism"
+      },
+      {
+        "slug": "the-intelligence-curse",
+        "title": "The Intelligence Curse"
       }
     ],
     "aliases": []
@@ -6664,6 +7177,10 @@
       }
     ],
     "backlinks": [
+      {
+        "slug": "agency-collapse",
+        "title": "Agency Collapse"
+      },
       {
         "slug": "contextual-legitimacy-and-relational-interpretation",
         "title": "Contextual Legitimacy and Relational Interpretation"
@@ -7659,12 +8176,16 @@
     "title": "Ownership",
     "path": "Ownership.md",
     "category": "Inclusionism Core",
-    "content": "# Ownership\n\n## Definition\n\nThe allocation of authority, responsibility, participation rights, and claims over value-generating systems.\n\n---\n\n## Inclusionist Perspective\n\nOwnership is not merely possession.\n\nOwnership is a relationship between agents and the value-generating systems in which they participate.\n\n---\n\n## Core Principle\n\nParticipation creates legitimate ownership claims.\n\nOwnership follows contribution.\n\nContributors should hold meaningful claims in the systems, institutions, datasets, economies, and intelligence infrastructures they help create.\n\nThis does not mean every contribution creates identical ownership.\n\nIt means that ownership becomes less legitimate as it separates from [[Participation]], [[Relational Attribution]], and [[Value Distribution]].\n\n---\n\n## Inclusionist Perspective\n\nValue emerges relationally.\n\nOwnership should therefore reflect both:\n\n- individual differentiation\n- relational contribution\n\n---\n\n## Ownership and Agency\n\nOwnership is one mechanism through which civilizations distribute agency.\n\nThe concentration of ownership often produces the concentration of agency.\n\nOwnership claims do not extend to another person's identity, experience, or interpretation. [[Contextual Legitimacy and Relational Interpretation]] preserves [[Self Sovereignty]] while examining how relational representations can still affect value, opportunity, and agency.\n\n---\n\n## Inclusionist Perspective\n\nHealthy ownership systems balance:\n\n- innovation incentives\n- participation legitimacy\n- agency distribution\n- value recognition\n\n---\n\n## Relationships\n\n- [[Value]]\n- [[Agency]]\n- [[Participation]]\n- [[Equity]]\n- [[Value Distribution]]\n- [[Universal Basic Ownership]]\n- [[Relational Attribution]]\n- [[Intelligence Ownership]]\n- [[Collective Intelligence Capital]]\n- [[Data Dividend]]\n\n- [[Participation Precedes Ownership]]\n\n- [[Personal Data]]\n\n- [[Contextual Legitimacy and Relational Interpretation]]\n\n- [[Self Sovereignty]]\n\n---\n\n## Core Question\n\nHow should ownership evolve as value becomes increasingly collective, informational, and AI-mediated?\n\n[[Technological Constructivism]] extends this question by examining how ownership of constructed technologies shapes the conditions of future agency.",
+    "content": "# Ownership\n\n## Definition\n\nThe allocation of authority, responsibility, participation rights, and claims over value-generating systems.\n\n---\n\n## Inclusionist Perspective\n\nOwnership is not merely possession.\n\nOwnership is a relationship between agents and the value-generating systems in which they participate.\n\n---\n\n## Core Principle\n\nParticipation creates legitimate ownership claims.\n\nOwnership follows contribution.\n\nThe [[Relational Theory of Contributor Ownership]] explains how contributors can share claims in jointly produced assets and governance without acquiring ownership over another being's identity or agency.\n\nContributors should hold meaningful claims in the systems, institutions, datasets, economies, and intelligence infrastructures they help create.\n\nThis does not mean every contribution creates identical ownership.\n\nIt means that ownership becomes less legitimate as it separates from [[Participation]], [[Relational Attribution]], and [[Value Distribution]].\n\n---\n\n## Inclusionist Perspective\n\nValue emerges relationally.\n\nOwnership should therefore reflect both:\n\n- individual differentiation\n- relational contribution\n\n---\n\n## Ownership and Agency\n\nOwnership is one mechanism through which civilizations distribute agency.\n\nThe concentration of ownership often produces the concentration of agency.\n\nOwnership claims do not extend to another person's identity, experience, or interpretation. [[Contextual Legitimacy and Relational Interpretation]] preserves [[Self Sovereignty]] while examining how relational representations can still affect value, opportunity, and agency.\n\n---\n\n## Inclusionist Perspective\n\nHealthy ownership systems balance:\n\n- innovation incentives\n- participation legitimacy\n- agency distribution\n- value recognition\n\n---\n\n## Relationships\n\n- [[Value]]\n- [[Agency]]\n- [[Participation]]\n- [[Equity]]\n- [[Value Distribution]]\n- [[Universal Basic Ownership]]\n- [[Relational Attribution]]\n- [[Intelligence Ownership]]\n- [[Collective Intelligence Capital]]\n- [[Data Dividend]]\n\n- [[Participation Precedes Ownership]]\n\n- [[Personal Data]]\n\n- [[Contextual Legitimacy and Relational Interpretation]]\n\n- [[Self Sovereignty]]\n\n---\n\n## Core Question\n\nHow should ownership evolve as value becomes increasingly collective, informational, and AI-mediated?\n\n[[Technological Constructivism]] extends this question by examining how ownership of constructed technologies shapes the conditions of future agency.",
     "excerpt": "Ownership Definition The allocation of authority, responsibility, participation rights, and claims over value-generating systems. --- Inclusionist Perspective Ownership is not merely possession. Ownership is a relationship between agents and the value-generati",
     "description": "The allocation of authority, responsibility, participation rights, and claims over value-generating systems.",
     "antecedents": [],
     "status": "Canon",
     "links": [
+      {
+        "slug": "relational-theory-of-contributor-ownership",
+        "title": "Relational Theory of Contributor Ownership"
+      },
       {
         "slug": "participation",
         "title": "Participation"
@@ -7856,6 +8377,10 @@
         "title": "Relational Attribution"
       },
       {
+        "slug": "relational-theory-of-contributor-ownership",
+        "title": "Relational Theory of Contributor Ownership"
+      },
+      {
         "slug": "self-sovereignty",
         "title": "Self Sovereignty"
       },
@@ -7943,6 +8468,10 @@
       }
     ],
     "backlinks": [
+      {
+        "slug": "agency-collapse",
+        "title": "Agency Collapse"
+      },
       {
         "slug": "agency",
         "title": "Agency"
@@ -8110,6 +8639,10 @@
       {
         "slug": "collective-intelligence",
         "title": "Collective Intelligence"
+      },
+      {
+        "slug": "collective-operational-agency",
+        "title": "Collective Operational Agency"
       },
       {
         "slug": "community",
@@ -8564,6 +9097,10 @@
         "title": "Governance"
       },
       {
+        "slug": "informational-nonappropriation",
+        "title": "Informational Nonappropriation"
+      },
+      {
         "slug": "missing-notes-tracker",
         "title": "Missing Notes Tracker"
       },
@@ -8647,6 +9184,10 @@
       }
     ],
     "backlinks": [
+      {
+        "slug": "artificial-operational-agency",
+        "title": "Artificial Operational Agency"
+      },
       {
         "slug": "inclusionism-canon-v10-moc",
         "title": "Inclusionism Canon v1.0"
@@ -9141,12 +9682,20 @@
     "title": "Recognition",
     "path": "Recognition.md",
     "category": "Inclusionism Core",
-    "content": "# Recognition\n\n## Definition\n\nThe acknowledgment that an agent exists, participates, contributes, or belongs within a system.\n\n---\n\n## Inclusionist Perspective\n\nRecognition transforms witnessing into social legitimacy.\n\n---\n\n## Core Principle\n\nParticipation becomes meaningful when it is recognized.\n\n---\n\n## Inclusionist Perspective\n\nMany forms of exclusion emerge not from hostility but from failures of recognition.\n\nUnrecognized participation often produces unrecognized value.\n\n## Recognition and Judgment\n\nRecognition requires taking a participant's experience and interpretation seriously. It does not require treating that interpretation as a complete factual account or as exclusive authority over another participant's intention.\n\nInstitutions preserve both recognition and disciplined judgment when they distinguish experience, evidence, interpretation, consequence, legitimacy, and response. See [[Contextual Legitimacy and Relational Interpretation]].\n\n---\n\n## Relationships\n\n- [[Witnessing]]\n    \n- [[Identification]]\n    \n- [[Participation]]\n    \n- [[Belonging]]\n    \n- [[Equity]]\n    \n- [[Value]]\n\n- [[Identity Maturation Theory]]\n\n- [[Universalism as an Outcome of Identity]]\n\n- [[Contextual Legitimacy and Relational Interpretation]]\n    \n\n---\n\n## Core Question\n\nWhat forms of participation remain unseen by existing systems?",
+    "content": "# Recognition\n\n## Definition\n\nThe acknowledgment that an agent exists, participates, contributes, or belongs within a system.\n\n---\n\n## Inclusionist Perspective\n\nRecognition transforms witnessing into social legitimacy.\n\n---\n\n## Core Principle\n\nParticipation becomes meaningful when it is recognized.\n\n---\n\n## Inclusionist Perspective\n\nMany forms of exclusion emerge not from hostility but from failures of recognition.\n\nUnrecognized participation often produces unrecognized value.\n\n[[Relational Legibility]] makes previously overlooked relations visible. [[Informational Nonappropriation]] distinguishes recognition from permission to use the information or control its subject.\n\n## Recognition and Judgment\n\nRecognition requires taking a participant's experience and interpretation seriously. It does not require treating that interpretation as a complete factual account or as exclusive authority over another participant's intention.\n\nInstitutions preserve both recognition and disciplined judgment when they distinguish experience, evidence, interpretation, consequence, legitimacy, and response. See [[Contextual Legitimacy and Relational Interpretation]].\n\n---\n\n## Relationships\n\n- [[Witnessing]]\n    \n- [[Identification]]\n    \n- [[Participation]]\n    \n- [[Belonging]]\n    \n- [[Equity]]\n    \n- [[Value]]\n\n- [[Identity Maturation Theory]]\n\n- [[Universalism as an Outcome of Identity]]\n\n- [[Contextual Legitimacy and Relational Interpretation]]\n    \n\n---\n\n## Core Question\n\nWhat forms of participation remain unseen by existing systems?",
     "excerpt": "Recognition Definition The acknowledgment that an agent exists, participates, contributes, or belongs within a system. --- Inclusionist Perspective Recognition transforms witnessing into social legitimacy. --- Core Principle Participation becomes meaningful wh",
     "description": "The acknowledgment that an agent exists, participates, contributes, or belongs within a system.",
     "antecedents": [],
     "status": "Canon",
     "links": [
+      {
+        "slug": "relational-legibility",
+        "title": "Relational Legibility"
+      },
+      {
+        "slug": "informational-nonappropriation",
+        "title": "Informational Nonappropriation"
+      },
       {
         "slug": "contextual-legitimacy-and-relational-interpretation",
         "title": "Contextual Legitimacy and Relational Interpretation"
@@ -9185,6 +9734,10 @@
       }
     ],
     "backlinks": [
+      {
+        "slug": "agency-collapse",
+        "title": "Agency Collapse"
+      },
       {
         "slug": "belonging",
         "title": "Belonging"
@@ -9230,6 +9783,10 @@
         "title": "Inclusionist Social Dynamic"
       },
       {
+        "slug": "informational-nonappropriation",
+        "title": "Informational Nonappropriation"
+      },
+      {
         "slug": "institutional-power",
         "title": "Institutional Power"
       },
@@ -9240,6 +9797,10 @@
       {
         "slug": "relational-attribution",
         "title": "Relational Attribution"
+      },
+      {
+        "slug": "relational-legibility",
+        "title": "Relational Legibility"
       },
       {
         "slug": "technological-constructivism",
@@ -9330,8 +9891,16 @@
     ],
     "backlinks": [
       {
+        "slug": "agency-collapse",
+        "title": "Agency Collapse"
+      },
+      {
         "slug": "code-of-equity",
         "title": "Code of Equity"
+      },
+      {
+        "slug": "collective-operational-agency",
+        "title": "Collective Operational Agency"
       },
       {
         "slug": "contextual-legitimacy-and-relational-interpretation",
@@ -9370,6 +9939,10 @@
         "title": "Personal Data"
       },
       {
+        "slug": "relational-theory-of-contributor-ownership",
+        "title": "Relational Theory of Contributor Ownership"
+      },
+      {
         "slug": "technological-constructivism",
         "title": "Technological Constructivism"
       },
@@ -9389,16 +9962,136 @@
     "aliases": []
   },
   {
+    "slug": "relational-legibility",
+    "title": "Relational Legibility",
+    "path": "Relational Legibility.md",
+    "category": "Inclusionism Core",
+    "content": "# Relational Legibility\n\nRelational legibility is the capacity to perceive or infer previously inaccessible relationships, contributions, or consequences. It can help institutions recognize overlooked work and help researchers interpret unfamiliar forms of communication. Its benefits depend on what is inferred, who can use the inference, and whether the affected participants can contest it.\n\nLegibility is partial and asymmetric. A system can know more about a person while that person learns less about how the system governs them. Inferences can be wrong or intrusive. [[Recognition]] requires disciplined judgment, and [[Informational Nonappropriation]] limits what an observer may do with what becomes legible. See [[Contextual Legitimacy and Relational Interpretation]] and [[Agency Alignment]].",
+    "excerpt": "Relational Legibility Relational legibility is the capacity to perceive or infer previously inaccessible relationships, contributions, or consequences. It can help institutions recognize overlooked work and help researchers interpret unfamiliar forms of commun",
+    "description": "The capacity to perceive or infer relations previously inaccessible to an observer.",
+    "antecedents": [],
+    "status": "Canon",
+    "links": [
+      {
+        "slug": "recognition",
+        "title": "Recognition"
+      },
+      {
+        "slug": "informational-nonappropriation",
+        "title": "Informational Nonappropriation"
+      },
+      {
+        "slug": "contextual-legitimacy-and-relational-interpretation",
+        "title": "Contextual Legitimacy and Relational Interpretation"
+      },
+      {
+        "slug": "agency-alignment",
+        "title": "Agency Alignment"
+      }
+    ],
+    "backlinks": [
+      {
+        "slug": "inclusionism-canon-v10-moc",
+        "title": "Inclusionism Canon v1.0"
+      },
+      {
+        "slug": "informational-nonappropriation",
+        "title": "Informational Nonappropriation"
+      },
+      {
+        "slug": "recognition",
+        "title": "Recognition"
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "slug": "relational-theory-of-contributor-ownership",
+    "title": "Relational Theory of Contributor Ownership",
+    "path": "Relational Theory of Contributor Ownership.md",
+    "category": "Inclusionism Core",
+    "content": "# Relational Theory of Contributor Ownership\n\nContributors should own what they contribute to. In jointly productive systems, legitimate claims can attach to defined works, assets, revenue, or governance rights. [[Relational Attribution]] identifies meaningful contributions, including informational inputs, alongside labor, capital, and infrastructure. Claims can be collective where attribution to individuals is impractical. Incidental influence does not create a permanent claim. Where shares cannot be attributed precisely, disclose the assumptions and provide a way to contest them.\n\nThe claim reaches the value or system helped into being. Contribution does not establish ownership over another being's identity or agency. A community that helps develop a creator's work may have a claim tied to identifiable production, while the creator retains self-determination.\n\nThis develops [[Ownership]], [[Universal Basic Ownership]], and [[Intelligence Ownership]] within the limits of [[Informational Nonappropriation]].",
+    "excerpt": "Relational Theory of Contributor Ownership Contributors should own what they contribute to. In jointly productive systems, legitimate claims can attach to defined works, assets, revenue, or governance rights. Relational Attribution identifies meaningful contri",
+    "description": "A theory of ownership claims arising from traceable participation in jointly produced value.",
+    "antecedents": [],
+    "status": "Canon",
+    "links": [
+      {
+        "slug": "relational-attribution",
+        "title": "Relational Attribution"
+      },
+      {
+        "slug": "ownership",
+        "title": "Ownership"
+      },
+      {
+        "slug": "universal-basic-ownership",
+        "title": "Universal Basic Ownership"
+      },
+      {
+        "slug": "intelligence-ownership",
+        "title": "Intelligence Ownership"
+      },
+      {
+        "slug": "informational-nonappropriation",
+        "title": "Informational Nonappropriation"
+      }
+    ],
+    "backlinks": [
+      {
+        "slug": "agency-collapse",
+        "title": "Agency Collapse"
+      },
+      {
+        "slug": "inclusionism-canon-v10-moc",
+        "title": "Inclusionism Canon v1.0"
+      },
+      {
+        "slug": "informational-nonappropriation",
+        "title": "Informational Nonappropriation"
+      },
+      {
+        "slug": "ownership",
+        "title": "Ownership"
+      },
+      {
+        "slug": "the-intelligence-curse",
+        "title": "The Intelligence Curse"
+      }
+    ],
+    "aliases": []
+  },
+  {
     "slug": "religious-freedom",
     "title": "Religious Freedom",
     "path": "Religious Freedom.md",
     "category": "Inclusionism Core",
-    "content": "# Religious Freedom\n\n## Definition\nThe freedom of individuals and communities to develop, practice, interpret, and participate in systems of spiritual meaning.\n\n---\n\n## Inclusionist Perspective\nPlural meaning systems increase civilizational diversity and adaptive resilience.\n\n---\n\n## Relationships\n- [[Meaning]]\n- [[Identity]]\n- [[Belonging]]\n- [[Individual Liberty]]\n- [[Pluralism]]\n\n---\n\n## Questions\n- Can secular systems preserve spiritual plurality?\n- How should civilization negotiate conflicting belief systems?",
-    "excerpt": "Religious Freedom Definition The freedom of individuals and communities to develop, practice, interpret, and participate in systems of spiritual meaning. --- Inclusionist Perspective Plural meaning systems increase civilizational diversity and adaptive resilie",
-    "description": "The freedom of individuals and communities to develop, practice, interpret, and participate in systems of spiritual meaning.",
+    "content": "# Religious Freedom\n\n## Definition\nThe freedom of individuals and communities to develop, practice, interpret, question, change, leave, or decline systems of spiritual meaning without coercion.\n\n---\n\n## Inclusionist Perspective\nPlural meaning systems increase civilizational diversity and adaptive resilience. The right to participate in religious life and the right not to participate are expressions of the same commitment to [[Agency]], [[Individual Liberty]], and [[Pluralism]].\n\n**No belief deserves immunity from criticism, and no person should lose their agency because of what they believe. The purpose of secularism is not to abolish religion but to prevent any religion from monopolizing the conditions of human freedom.**\n\nFreedom of conscience protects believers, nonbelievers, doubters, converts, and those who reinterpret their traditions. It includes the freedom to criticize religious and secular claims, to advocate for or against them, and to change one's mind. Criticism of an idea is not, by itself, coercion of a person who holds it. Nor does a sincere conviction authorize its holder to govern another person's conscience.\n\nSecular institutions are subject to the same standard. A government or institution that compels unbelief merely substitutes secular domination for religious domination. The Inclusionist concern is not whether a person chooses religious observance or a secular life, but whether the choice is meaningfully theirs and whether its exercise unjustifiably constrains the agency of others.\n\nVoluntary observance, including practices others find restrictive, can express self-determination. Imposed observance, forced abandonment of belief, discriminatory exclusion, and punishment for dissent require separate scrutiny of the power exercised and the consequences imposed.\n\n## Criticism, Power, and Context\nNo religion, philosophy, or secular doctrine has a right to be shielded from reasoned disagreement, satire, or challenge. But the legitimacy of a particular interaction is not established simply because its target is a belief rather than a person. [[Contextual Legitimacy and Relational Interpretation]] asks whose agency is exercised, who holds relevant power, and who bears the consequences. [[Dignity, Satire, and Consequential Ridicule]] distinguishes challenging a doctrine or institution from ridicule that foreseeably burdens people unrelated to the criticized conduct.\n\nThe same standard applies to dominant and minority traditions. Defending the right to criticize a belief does not justify harassment, threats, or coercive restrictions on those who hold it. Protecting believers against domination does not entitle their beliefs or institutions to immunity from accountability.\n\n## Questions\n- Can secular systems preserve spiritual plurality without becoming a competing orthodoxy?\n- How should civilization negotiate conflicting belief systems when their practices affect others' agency?\n- When does criticism of a belief become an exercise of domination over believers?\n- Who has the authority to define the boundaries of conscience, and how may that authority be challenged?\n\n---\n\n## Relationships\n- [[Meaning]]\n- [[Identity]]\n- [[Belonging]]\n- [[Individual Liberty]]\n- [[Pluralism]]\n- [[Agency]]\n- [[Self Sovereignty]]\n- [[Contextual Legitimacy and Relational Interpretation]]\n- [[Dignity, Satire, and Consequential Ridicule]]",
+    "excerpt": "Religious Freedom Definition The freedom of individuals and communities to develop, practice, interpret, question, change, leave, or decline systems of spiritual meaning without coercion. --- Inclusionist Perspective Plural meaning systems increase civilizatio",
+    "description": "The freedom of individuals and communities to develop, practice, interpret, question, change, leave, or decline systems of spiritual meaning without coercion.",
     "antecedents": [],
     "status": "Canon",
     "links": [
+      {
+        "slug": "agency",
+        "title": "Agency"
+      },
+      {
+        "slug": "individual-liberty",
+        "title": "Individual Liberty"
+      },
+      {
+        "slug": "pluralism",
+        "title": "Pluralism"
+      },
+      {
+        "slug": "contextual-legitimacy-and-relational-interpretation",
+        "title": "Contextual Legitimacy and Relational Interpretation"
+      },
+      {
+        "slug": "dignity-satire-and-consequential-ridicule",
+        "title": "Dignity, Satire, and Consequential Ridicule"
+      },
       {
         "slug": "meaning",
         "title": "Meaning"
@@ -9412,12 +10105,8 @@
         "title": "Belonging"
       },
       {
-        "slug": "individual-liberty",
-        "title": "Individual Liberty"
-      },
-      {
-        "slug": "pluralism",
-        "title": "Pluralism"
+        "slug": "self-sovereignty",
+        "title": "Self Sovereignty"
       }
     ],
     "backlinks": [
@@ -9566,6 +10255,10 @@
     ],
     "backlinks": [
       {
+        "slug": "agency-centered-transhumanism",
+        "title": "Agency-Centered Transhumanism"
+      },
+      {
         "slug": "contextual-legitimacy-and-relational-interpretation",
         "title": "Contextual Legitimacy and Relational Interpretation"
       },
@@ -9598,6 +10291,10 @@
         "title": "Identity"
       },
       {
+        "slug": "informational-nonappropriation",
+        "title": "Informational Nonappropriation"
+      },
+      {
         "slug": "mesh-regions",
         "title": "Mesh Regions"
       },
@@ -9616,6 +10313,10 @@
       {
         "slug": "privacy",
         "title": "Privacy"
+      },
+      {
+        "slug": "religious-freedom",
+        "title": "Religious Freedom"
       },
       {
         "slug": "technological-constructivism",
@@ -10043,6 +10744,10 @@
         "title": "AI Governance"
       },
       {
+        "slug": "agency-centered-transhumanism",
+        "title": "Agency-Centered Transhumanism"
+      },
+      {
         "slug": "agency",
         "title": "Agency"
       },
@@ -10241,6 +10946,50 @@
       {
         "slug": "privacy",
         "title": "Privacy"
+      }
+    ],
+    "aliases": []
+  },
+  {
+    "slug": "the-intelligence-curse",
+    "title": "The Intelligence Curse",
+    "path": "The Intelligence Curse.md",
+    "category": "Inclusionism Core",
+    "content": "# The Intelligence Curse\n\nIn his [StarTalk conversation on AI alignment](https://www.youtube.com/watch?v=4Id5aTlYkHg), Aza Raskin uses the resource-curse analogy to ask what happens when institutions increasingly rely on machine intelligence and face weaker incentives to invest in people's welfare and capabilities. [StarTalk's episode notes](https://startalkmedia.com/show/the-game-theory-of-ai-with-aza-raskin/) situate the discussion alongside game theory and the incentives driving AI development.\n\nInclusionism extends the analogy by asking who helped produce the intelligence and who controls its use. Machine intelligence incorporates knowledge, information, labor, capital, and infrastructure. [[Intelligence Ownership]] and the [[Relational Theory of Contributor Ownership]] ask how contributors can retain a stake in the systems they enable.\n\nThe curse describes a possible incentive mechanism. [[Agency Collapse]] describes the wider condition it could help produce. [[Agency Alignment]] offers a separate standard for evaluating deployments. These are theoretical claims with different scopes.",
+    "excerpt": "The Intelligence Curse In his [StarTalk conversation on AI alignment](https://www.youtube.com/watch?v=4Id5aTlYkHg), Aza Raskin uses the resource-curse analogy to ask what happens when institutions increasingly rely on machine intelligence and face weaker incen",
+    "description": "A resource-curse analogy for institutions that grow reliant on machine intelligence while neglecting the people they serve.",
+    "antecedents": [],
+    "status": "Canon",
+    "links": [
+      {
+        "slug": "intelligence-ownership",
+        "title": "Intelligence Ownership"
+      },
+      {
+        "slug": "relational-theory-of-contributor-ownership",
+        "title": "Relational Theory of Contributor Ownership"
+      },
+      {
+        "slug": "agency-collapse",
+        "title": "Agency Collapse"
+      },
+      {
+        "slug": "agency-alignment",
+        "title": "Agency Alignment"
+      }
+    ],
+    "backlinks": [
+      {
+        "slug": "ai-governance",
+        "title": "AI Governance"
+      },
+      {
+        "slug": "agency-collapse",
+        "title": "Agency Collapse"
+      },
+      {
+        "slug": "inclusionism-canon-v10-moc",
+        "title": "Inclusionism Canon v1.0"
       }
     ],
     "aliases": []
@@ -10689,6 +11438,10 @@
       {
         "slug": "relational-attribution",
         "title": "Relational Attribution"
+      },
+      {
+        "slug": "relational-theory-of-contributor-ownership",
+        "title": "Relational Theory of Contributor Ownership"
       },
       {
         "slug": "value-distribution-systems",

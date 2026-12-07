@@ -1,5 +1,7 @@
 # AI Governance
 
+[[Agency Alignment]] extends AI governance to the meaningful choices, rights of appeal, and participation available to people affected by AI decisions. [[The Intelligence Curse]] describes one incentive that can undermine those conditions.
+
 ## Definition
 Systems for coordinating the development, deployment, and alignment of artificial intelligence.
 

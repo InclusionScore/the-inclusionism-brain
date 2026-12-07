@@ -52,7 +52,7 @@ export async function getEditorialEssays(): Promise<Essay[]> {
 }
 
 export async function getEditorialEssay(slug: string): Promise<Essay | undefined> {
-  return (await getEditorialEssays()).find((essay) => essay.slug === slug);
+  return (await getEditorialEssays()).find((essay) => essay.slug === slug) ?? getEssay(slug);
 }
 
 export async function getEditorialPodcastEpisodes(): Promise<PodcastEpisode[]> {

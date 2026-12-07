@@ -48,6 +48,8 @@ A system becomes exploitative when it converts contribution into value while lea
 
 ## Agency in Context
 
+The capacity to act can be delegated to machines or exercised collectively. [[Artificial Operational Agency]] and [[Collective Operational Agency]] distinguish these capacities from subjective experience, moral standing, and responsibility. [[Agency-Centered Transhumanism]] evaluates enhancement by the self-determination it makes possible. [[Agency Collapse]] describes how collective capabilities can grow while participants' agency diminishes.
+
 Agency must be assessed through relationships and consequences, not intention, formal rights, consciousness, or identity alone.
 
 The same interaction can expand agency in one relationship while constraining it in another. [[Contextual Legitimacy and Relational Interpretation]] evaluates these simultaneous effects without assuming that every perspective is equally accurate or that aggregate benefit justifies a fundamental violation of agency.

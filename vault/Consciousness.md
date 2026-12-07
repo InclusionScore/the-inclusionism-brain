@@ -1,18 +1,18 @@
 # Consciousness
 
 ## Definition
-The capacity of a system to recognize, interpret, and integrate meaningful state changes.
+Consciousness concerns subjective experience. The capacity to recognize, interpret, and integrate meaningful state changes describes functions that can be studied independently of whether a system experiences them.
 
 ---
 
 ## Inclusionist Perspective
-Value requires recognition by conscious systems.
+Conscious experience can disclose forms of value such as suffering and pleasure. Whether every form of value requires consciousness remains open. Consciousness is not the exclusive basis of intrinsic moral standing.
 
 ## Clarification
 
 Inclusionism does not use consciousness primarily in a mystical or supernatural sense.
 
-Instead, consciousness refers to the capacity of systems to:
+The canon also examines functions associated with consciousness, including the capacity to:
 - interpret information
 - maintain subjective continuity
 - model environments
@@ -41,11 +41,11 @@ This framework remains compatible with multiple philosophical interpretations of
 ---
 
 ## Inclusionist Perspective
-Consciousness is the capacity of systems to:
+Functional inquiry examines how systems:
 - interpret informational environments
 - maintain adaptive continuity
 - generate meaning
 - model relationships
 - participate within coordination systems
 
-Inclusionism does not require supernatural or mystical interpretations of consciousness.
+Inclusionism does not require supernatural or mystical interpretations of consciousness. [[Artificial Operational Agency]] and [[Collective Operational Agency]] explain why functional capacities alone cannot establish subjective experience.

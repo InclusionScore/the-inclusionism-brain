@@ -30,6 +30,7 @@ Interaction
 - [[Witnessing]]
 - [[Agency]]
 - [[Fairness]]
+- [[Agency Collapse]]
 
 ---
 
@@ -50,6 +51,9 @@ Interaction
 - [[Equity]]
 - [[Code of Equity]]
 - [[Relational Attribution]]
+- [[Relational Theory of Contributor Ownership]]
+- [[Informational Nonappropriation]]
+- [[Relational Legibility]]
 - [[Value Distribution]]
 - [[Value Distribution Systems]]
 - [[Universal Basic Ownership]]
@@ -80,6 +84,10 @@ Interaction
 - [[Collective Intelligence Capital]]
 - [[AI Economies]]
 - [[Intelligence Ownership]]
+- [[Artificial Operational Agency]]
+- [[Collective Operational Agency]]
+- [[Agency Alignment]]
+- [[The Intelligence Curse]]
 
 ---
 
@@ -94,6 +102,7 @@ Interaction
 # Future Civilization
 
 - [[Transhumanism]]
+- [[Agency-Centered Transhumanism]]
 - [[Posthumanism]]
 - [[Optimization]]
 - [[Strong AI Successionism]]

@@ -28,7 +28,7 @@ function entryXml(entry: SitemapEntry) {
 }
 
 export function GET() {
-  const staticRoutes = ["", "/what-is-inclusionism", "/issues", "/ideas", "/graph", "/compare", "/notes", "/essays", "/podcast", "/debate", "/pest", "/about/james-felton-keith", "/about/keith-institute", "/publications"].map((path) => ({
+  const staticRoutes = ["", "/what-is-inclusionism", "/issues", "/ideas", "/graph", "/compare", "/notes", "/essays", "/podcast", "/debate", "/pest", "/about/james-felton-keith", "/about/keith-institute", "/publications", "/agency-collapse"].map((path) => ({
     url: siteUrl(path || "/")
   }));
 
