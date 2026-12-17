@@ -31,6 +31,7 @@ Interaction
 - [[Agency]]
 - [[Fairness]]
 - [[Agency Collapse]]
+- [[Recursive Relational Agency]]
 
 ---
 

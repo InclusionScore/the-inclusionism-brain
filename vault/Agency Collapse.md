@@ -1,6 +1,6 @@
 ---
 description: "A proposed civilizational risk in which collective capability grows while participants lose meaningful control over their lives."
-dateModified: 2026-12-07
+dateModified: 2026-12-17
 ---
 
 # Agency Collapse
@@ -16,6 +16,10 @@ Humanity can survive an Agency Collapse. Economic output and aggregate wealth ca
 **Destructive:** [[Interaction]] → Collective Value Creation → Appropriation → [[Ownership Concentration|Concentrated Ownership]] → Structural Dependency → Diminished [[Agency]] → Agency Collapse.
 
 Frontier AI can accelerate either trajectory. It can widen access to knowledge and increase the ability to act collectively. It can also magnify the leverage of institutions controlling collectively produced tools, intelligence, and infrastructure. [[Intelligence Ownership]] and [[Agency Alignment]] help explain which effects become durable.
+
+## Recursive relational agency
+
+[[Recursive Relational Agency]] names the constructive feedback process in which capacities generated through collective action create further possibilities for the self-determination of participants. Agency Collapse is its destructive counterpart: collective power compounds while the return of agency to constituents contracts. Examine who can choose, refuse, influence, contest, and become across successive cycles; an increase in aggregate capability is insufficient evidence of legitimate expansion.
 
 ## Scope of the analogy
 

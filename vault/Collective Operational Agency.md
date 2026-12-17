@@ -8,4 +8,6 @@ A cooperative, public institution, or human-machine organization can act through
 
 Distinguish who made action possible, who authorized it, who could revise or stop it, and who bears the consequences. These questions locate [[Relational Attribution|contribution]], authority, and responsibility at their proper levels. Meaningful [[Participation]] requires ways to contest collective decisions and to hold delegates to account.
 
+[[Recursive Relational Agency]] distinguishes the descriptive capacity of the collective from the ethical question of whether that capacity returns to affected participants as further agency.
+
 See [[Collective Intelligence]], [[Artificial Operational Agency]], and [[Agency Collapse]].
