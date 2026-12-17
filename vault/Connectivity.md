@@ -21,7 +21,7 @@ Connectivity increases adaptive intelligence.
 ---
 
 ## Inclusionist Claim
-The meaning of life is connectivity.
+The meaning of life is connectivity, understood as experiencing existence through relationships. The objective of civilization is to expand the legitimate agency with which participants experience connection, including the freedom to withdraw. [[Recursive Relational Agency]] distinguishes this purpose from indiscriminately maximizing connections or collective capability.
 
 ---
 

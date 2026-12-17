@@ -52,6 +52,8 @@ The capacity to act can be delegated to machines or exercised collectively. [[Ar
 
 Agency must be assessed through relationships and consequences, not intention, formal rights, consciousness, or identity alone.
 
+[[Recursive Relational Agency]] explains how coordinated agency becomes legitimate when its resulting capacities return to participants as expanded possibilities for self-determination, rather than reinforcing dependency.
+
 The same interaction can expand agency in one relationship while constraining it in another. [[Contextual Legitimacy and Relational Interpretation]] evaluates these simultaneous effects without assuming that every perspective is equally accurate or that aggregate benefit justifies a fundamental violation of agency.
 
 ---

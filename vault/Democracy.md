@@ -62,6 +62,12 @@ Democracy succeeds when participation remains meaningful rather than performativ
 
 ---
 
+## Democracy as recursive agency
+
+[[Recursive Relational Agency]] defines the purpose of democratic coordination as the creation of collective capacities that return to affected participants as meaningful agency. Acknowledging a preference does not require satisfying it. Legitimate decisions protect dignity and the agency of others, use evidence of consequences, and provide meaningful ways to contest and revise outcomes. Democratic voice and accountable, evidence-informed institutional incentives complement rather than replace one another. Participation cannot require universal surveillance or constant voting.
+
+---
+
 ## Core Question
 
 How can participation scale without becoming disconnected from governance?
