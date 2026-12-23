@@ -32,6 +32,12 @@ Attribution also depends on distinguishing what occurred from how an interaction
 
 ---
 
+## Market discovery and attribution
+
+[[Capitalism and the Age of Knowing]] distinguishes discovering economic value from identifying who contributed to it. As more productive relationships become legible, market creation and bargaining strength need not be the sole gateways to legitimate economic recognition. Contributions must be evaluated through evidence, and claims remain bounded by [[Relational Theory of Contributor Ownership]] and [[Informational Nonappropriation]].
+
+---
+
 ## Relationships
 
 - [[Value]]
@@ -55,6 +61,8 @@ Attribution also depends on distinguishing what occurred from how an interaction
 - [[Data]]
 
 - [[Personal Data]]
+
+- [[Capitalism and the Age of Knowing]]
 
 - [[Technological Constructivism]]
 
