@@ -52,6 +52,7 @@ Interaction
 - [[Equity]]
 - [[Code of Equity]]
 - [[Relational Attribution]]
+- [[Capitalism and the Age of Knowing]]
 - [[Relational Theory of Contributor Ownership]]
 - [[Informational Nonappropriation]]
 - [[Relational Legibility]]

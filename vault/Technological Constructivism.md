@@ -4,7 +4,7 @@ provenance: "An Inclusionist concept developed by James Felton Keith. It builds 
 antecedents:
   - Technological Determinism
   - Social Construction of Technology
-dateModified: 2026-09-23
+dateModified: 2026-12-23
 ---
 
 # Technological Constructivism
@@ -137,6 +137,12 @@ Technological legitimacy depends on whether transformed conditions remain accoun
 
 ---
 
+## Economic evolution
+
+[[Capitalism and the Age of Knowing]] applies this recursive theory to political economy. The institutions that incentivize technology can change the informational conditions that made those institutions useful. Market discovery remains valuable, but improved relational attribution may allow legitimate economic claims to arise without requiring contributors to establish separate markets. The transition is contingent on governance, evidence, privacy, and the distribution of agency.
+
+---
+
 ## Relationships
 
 - [[Technology]]
@@ -152,6 +158,7 @@ Technological legitimacy depends on whether transformed conditions remain accoun
 - [[Recognition]]
 - [[Ownership]]
 - [[Relational Attribution]]
+- [[Capitalism and the Age of Knowing]]
 - [[Value Distribution]]
 - [[Collective Intelligence Capital]]
 - [[Intelligence Ownership]]
